@@ -623,4 +623,72 @@ body="""
 related=["moroccan-culture-traditions-food", "how-to-plan-a-trip-to-morocco", "best-places-to-visit-in-morocco"],
 external=("Visit Morocco (Office national marocain du tourisme) : Tanger", "https://visitmorocco.com/tangier"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="organisation-mariage-tanger-wedding-planning",
+lang="fr",
+title="Organisation de mariage à Tanger : le guide du wedding planning, étape par étape",
+seo_title="Organisation de mariage à Tanger : guide wedding planning",
+desc="Calendrier, choix du lieu, prestataires, budget et jour J : comment organiser un mariage à Tanger, seul ou avec un wedding planner, sans rien oublier.",
+category="Culture", category_url="/culture/",
+image="moroccan-musicians-traditional-dress",
+published="2026-12-28", updated=None,
+destinations=[],
+intro="Un mariage à Tanger mobilise deux familles, une dizaine de prestataires et souvent des invités venus d'Europe. Entre la médina, les villas de la Vieille Montagne et les jardins face au détroit, la ville offre des décors superbes, mais elle impose aussi ses contraintes : haute saison très demandée, vent marin, accès parfois difficiles. Ce guide reprend, dans l'ordre, les décisions à prendre pour organiser la fête sereinement.",
+key_answer="<p><strong>En bref :</strong> pour organiser un mariage à Tanger, comptez neuf à douze mois de préparation pour une date d'été. Fixez d'abord la date, le nombre d'invités et l'enveloppe globale, réservez le lieu, puis le traiteur, la <em>neggafa</em>, la musique et le photographe. Préparez une feuille de route horaire commune à tous les prestataires et confiez la coordination du jour J à une seule personne, proche ou professionnel.</p>",
+body="""
+<h2 id="cadre">Fixer le cadre : date, invités, budget</h2>
+<p>Trois chiffres conditionnent toute l'organisation. La <strong>date</strong> d'abord : juillet et août sont les mois les plus demandés, quand les familles installées à l'étranger rentrent au pays ; mai, juin et septembre offrent un bon équilibre entre douceur et disponibilité. Le <strong>nombre d'invités</strong> ensuite, qui détermine les lieux possibles. Le <strong>budget</strong> enfin, à répartir par postes avant de visiter quoi que ce soit.</p>
+<p>Pensez aussi au calendrier religieux : les familles évitent le Ramadan et la période de l'Aïd mobilise beaucoup de monde.</p>
+
+<h2 id="calendrier">Le calendrier de préparation</h2>
+<div class="table-wrap"><table>
+<caption>Rétroplanning indicatif pour un mariage d'été à Tanger</caption>
+<thead><tr><th scope="col">Quand</th><th scope="col">Ce qu'il faut faire</th></tr></thead>
+<tbody>
+<tr><td>12 à 9 mois avant</td><td>Date, budget, liste d'invités provisoire, réservation du lieu</td></tr>
+<tr><td>9 à 6 mois avant</td><td>Traiteur, <em>neggafa</em>, orchestre ou DJ, photographe et vidéaste</td></tr>
+<tr><td>6 à 3 mois avant</td><td>Décoration, tenues et essayages, save-the-date, hébergements des invités</td></tr>
+<tr><td>3 à 1 mois avant</td><td>Dégustation, faire-part, transferts, plan de table</td></tr>
+<tr><td>Dernière semaine</td><td>Feuille de route horaire, réunion finale sur place, règlements préparés</td></tr>
+</tbody></table></div>
+
+<h2 id="lieu">Choisir le lieu de réception</h2>
+<p>Chaque type de lieu a ses atouts. Le <strong>riad de la médina</strong> convient à une fête intime ou à la soirée du henné, mais ses ruelles compliquent les livraisons. La <strong>villa</strong> sur la Vieille Montagne ou le long de la côte permet une réception en plein air avec vue sur le détroit, à condition de tout apporter. La <strong>salle de réception</strong> reste la solution la plus simple pour plusieurs centaines d'invités. Pour toute fête en extérieur, exigez un espace couvert de repli : le vent peut se lever sans prévenir.</p>
+
+<h2 id="prestataires">Constituer l'équipe de prestataires</h2>
+<ul>
+<li><strong>Le traiteur</strong> : menu, personnel de service, vaisselle, thé et pâtisseries. Notre guide <a href="/articles/traiteur-tanger-mariage-reception/">traiteur à Tanger</a> détaille les formats de service et les questions à poser.</li>
+<li><strong>La <em>neggafa</em></strong> : tenues, bijoux, <em>amaria</em> et mise en scène des entrées de la mariée.</li>
+<li><strong>La musique</strong> : orchestre andalou en début de soirée, orchestre chaâbi ou DJ pour danser, <em>dakka</em> pour les entrées.</li>
+<li><strong>Le photographe et le vidéaste</strong>, à réserver tôt pour la haute saison.</li>
+<li><strong>La décoration</strong> : estrade des mariés, fleurs, éclairage, dressage des tables.</li>
+</ul>
+<p>Pour comprendre la place de ces traditions dans la vie marocaine, lisez aussi notre guide (en anglais) sur <a href="/articles/moroccan-culture-traditions-food/">la culture, les traditions et la cuisine du Maroc</a>.</p>
+
+<h2 id="wedding-planner">Organiser seul ou avec un wedding planner ?</h2>
+<p>Une petite fête organisée sur place, avec des prestataires que la famille connaît déjà, peut très bien se préparer sans aide extérieure. Dès que le mariage dépasse la centaine d'invités, ou que les mariés vivent loin, la coordination devient un travail à part entière : comparer les devis, suivre les acomptes, caler les horaires de chaque équipe, gérer les invités venus de l'étranger.</p>
+<p>C'est le rôle d'un service de <a href="https://luxuryeventsbyfouad.com/wedding-planning/">Wedding planning à Tanger</a> : sélectionner les prestataires, tenir le budget et diriger la soirée pour que les mariés et leurs parents en profitent pleinement. Les formules vont de l'accompagnement complet à la simple coordination du jour J.</p>
+
+<h2 id="invites">Penser aux invités venus de loin</h2>
+<p>Annoncez la date six mois à l'avance : billets d'avion et traversées en ferry depuis Tarifa ou Algeciras sont plus chers à l'approche de l'été. Envoyez un guide pratique avec le programme, le code vestimentaire, des hébergements recommandés et un contact joignable sur WhatsApp. Une navette depuis l'aéroport Ibn Battouta et le port simplifie beaucoup les arrivées. Pour occuper une journée libre, une excursion vers <a href="/destinations/chefchaouen/">Chefchaouen</a> plaît presque toujours.</p>
+
+<h2 id="jour-j">Le jour J : tout repose sur la feuille de route</h2>
+<p>Un grand mariage marocain dure souvent jusqu'au petit matin, avec plusieurs entrées de la mariée, un dîner servi vers minuit et des danses entre chaque moment fort. Les horaires glissent toujours un peu ; l'essentiel est que la <em>neggafa</em>, l'orchestre, le photographe et le traiteur suivent le même document. Lors d'un <a href="https://luxuryeventsbyfouad.com/wedding-planning/">mariage à Tanger</a> bien coordonné, une seule personne répond aux prestataires, et la famille n'a plus à décrocher son téléphone.</p>
+<div class="callout"><strong>Bon à savoir</strong><p>Préparez une petite trousse d'urgence (épingles, aiguilles, médicaments de base, chargeurs) et confiez les enveloppes de règlement à un proche désigné avant le début de la soirée.</p></div>
+
+<h2 id="faq">FAQ : organiser un mariage à Tanger</h2>
+<div class="faq">
+<details><summary>Combien de temps faut-il pour organiser un mariage à Tanger ?</summary><p>Neuf à douze mois pour une date de haute saison, notamment pour réserver le lieu et les prestataires les plus demandés. En basse saison, six mois suffisent souvent.</p></details>
+<details><summary>Quelle est la meilleure période pour se marier à Tanger ?</summary><p>Mai, juin et septembre offrent des températures douces et plus de disponibilités. Juillet et août réunissent davantage de proches vivant à l'étranger, mais demandent de réserver très tôt.</p></details>
+<details><summary>Peut-on organiser un mariage à Tanger depuis l'étranger ?</summary><p>Oui, à condition d'avoir un relais fiable sur place pour visiter les lieux, rencontrer les prestataires et suivre l'avancement, que ce soit un proche ou un wedding planner local.</p></details>
+<details><summary>Que fait un wedding planner le jour du mariage ?</summary><p>Il vérifie le montage, accueille chaque prestataire, synchronise les entrées de la mariée avec la musique et le photographe, gère les imprévus et supervise la fin de soirée.</p></details>
+</div>
+
+<h2 id="pour-finir">Par où commencer dès aujourd'hui ?</h2>
+<p>Posez les trois chiffres de base, date, nombre d'invités et budget, puis réservez le lieu : tout le reste en découle. Gardez ensuite une seule feuille de route et une seule personne responsable de la coordination. Si vous préférez déléguer, une <a href="https://luxuryeventsbyfouad.com/wedding-planning/">Organisation de mariage à Tanger</a> confiée à une équipe locale vous permet de garder la main sur les choix importants tout en laissant la logistique à des professionnels. Pour d'autres idées autour des traditions marocaines, parcourez notre rubrique <a href="/culture/">Culture</a>.</p>
+""",
+related=["traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food", "how-to-plan-a-trip-to-morocco"],
+external=("Visit Morocco (Office national marocain du tourisme) : Tanger", "https://visitmorocco.com/tangier"),
+),
 ]
