@@ -1,0 +1,540 @@
+# -*- coding: utf-8 -*-
+"""Article content for Morocco Digital Guides.
+
+Body HTML uses root-relative links (/destinations/...) which the build script
+converts to relative links. {{fig:image-name|Caption}} inserts a figure with
+a photo credit. Every <h2> must have an id: it feeds the table of contents.
+"""
+
+AUTHOR = "Morocco Digital Guides Editorial Team"
+
+ARTICLES = [
+# ---------------------------------------------------------------------------
+dict(
+slug="marrakech-travel-guide",
+title="The Ultimate Guide to Visiting Marrakech",
+seo_title="Marrakech Travel Guide: What to See, Where to Stay & Tips",
+desc="Plan your Marrakech trip with our complete guide: the medina's essential sights, where to stay, how to get around, food to try, day trips and practical tips.",
+category="Destination Guide", category_url="/travel-guides/",
+image="marrakech-jemaa-el-fnaa",
+published="2026-12-02", updated=None,
+destinations=["marrakech"],
+intro="Marrakech rewards travellers who arrive with a plan and leave room for wandering. This guide covers the sights worth your time, the neighbourhoods to stay in, how to move around the medina and the habits that make a visit smoother.",
+key_answer="<p><strong>In short:</strong> give Marrakech at least three full days. Spend one on the medina's monuments (Koutoubia, Bahia Palace, Ben Youssef Madrasa, Saadian Tombs), one on the souks and Jemaa el-Fnaa, and one on the gardens and Gueliz or a day trip to the Atlas foothills. Stay in a riad inside the medina for atmosphere, or in Gueliz for space and easy taxis. Spring and autumn are the most comfortable seasons.</p>",
+body="""
+<h2 id="why-visit">Why Marrakech belongs on your itinerary</h2>
+<p>Founded in the late eleventh century under the Almoravid dynasty, Marrakech gave its name to the whole country in several European languages and remains one of Morocco's great imperial cities. Its walled medina has been a UNESCO World Heritage Site since 1985, and the city still works as a living market town as much as a monument.</p>
+<p>For first-time visitors it is also the easiest entry point to Morocco: Marrakech Menara Airport has direct flights from many European cities, the medina is compact enough to explore on foot, and the High Atlas, the Agafay stone desert and the Atlantic coast are all within day-trip range. If you are still deciding where to go, our overview of the <a href="/articles/best-places-to-visit-in-morocco/">best places to visit in Morocco for first-time travellers</a> shows how Marrakech fits into a wider route.</p>
+
+<h2 id="top-sights">Top sights in the medina</h2>
+<h3>Jemaa el-Fnaa</h3>
+<p>The main square is the heart of the old city. In the morning it is fairly quiet, with orange-juice stalls and a few henna artists; by late afternoon musicians, storytellers and acrobats gather, and at dusk rows of food stalls are set up. UNESCO recognised the square's tradition of oral culture in 2001, which is why it is often described as a living heritage site rather than simply a plaza.</p>
+<p>Performers who pose for photos expect a tip, so agree before you raise your camera, or simply watch from one of the café terraces around the edge.</p>
+<h3>Koutoubia Mosque</h3>
+<p>The twelfth-century Almohad minaret, roughly 77 metres tall including its spire, is the city's main landmark and an easy way to get your bearings. Non-Muslims cannot enter the mosque, but the surrounding gardens are open and are pleasant in the late afternoon light.</p>
+<h3>Bahia Palace</h3>
+<p>Built in the second half of the nineteenth century for the grand viziers of the time, the Bahia is a sequence of courtyards, painted cedar ceilings and zellige tilework. Arrive at opening time to see the rooms before tour groups fill them.</p>
+<h3>Ben Youssef Madrasa</h3>
+<p>This former Quranic college, rebuilt in its current form in the sixteenth century under the Saadians, is one of the finest examples of Moroccan decorative art you can visit. Students once lived in the small rooms that surround the central courtyard and its reflecting pool.</p>
+{{fig:marrakech-ben-youssef-madrasa|The courtyard of Ben Youssef Madrasa, with carved stucco, cedar wood and zellige tilework.}}
+<h3>Saadian Tombs and the Kasbah quarter</h3>
+<p>The Saadian Tombs date from the late sixteenth century and were sealed off for centuries before being rediscovered in 1917. Queues are common, so pair them with a walk through the Kasbah quarter and the nearby ruins of El Badi Palace.</p>
+<h3>Jardin Majorelle</h3>
+<p>Outside the medina walls, the garden created by painter Jacques Majorelle from the 1920s onwards is known for its cobalt-blue villa and cactus collection. Yves Saint Laurent and Pierre Bergé bought it in 1980, and the Musée Yves Saint Laurent next door opened in 2017. Tickets are sold for timed entry, so book ahead in busy seasons.</p>
+
+<div class="table-wrap"><table>
+<caption>Marrakech highlights at a glance</caption>
+<thead><tr><th scope="col">Sight</th><th scope="col">Area</th><th scope="col">Best time to go</th><th scope="col">Allow</th></tr></thead>
+<tbody>
+<tr><td>Jemaa el-Fnaa</td><td>Medina centre</td><td>Late afternoon to evening</td><td>1–2 hours</td></tr>
+<tr><td>Koutoubia gardens</td><td>Next to Jemaa el-Fnaa</td><td>Late afternoon</td><td>30 minutes</td></tr>
+<tr><td>Bahia Palace</td><td>Mellah / Kasbah side</td><td>Opening time</td><td>1 hour</td></tr>
+<tr><td>Ben Youssef Madrasa</td><td>Northern medina</td><td>Morning</td><td>45 minutes</td></tr>
+<tr><td>Saadian Tombs</td><td>Kasbah quarter</td><td>Opening time</td><td>45 minutes</td></tr>
+<tr><td>Jardin Majorelle</td><td>Gueliz side</td><td>First entry slot</td><td>1–1.5 hours</td></tr>
+</tbody></table></div>
+
+<h2 id="souks">Shopping in the souks</h2>
+<p>North of Jemaa el-Fnaa, the souks spread out in a web of covered lanes, traditionally organised by craft: leather, metalwork, carpets, spices, lanterns and woodwork each have their own quarters. Getting a little lost is part of the experience, but a downloaded offline map helps you find your way back to a landmark.</p>
+<ul>
+<li><strong>Bargaining is expected</strong> for most handicrafts. Decide what an item is worth to you before asking the price, stay friendly, and feel free to walk away.</li>
+<li><strong>Fixed-price shops</strong> and cooperatives are a good way to check what fair prices look like before you negotiate elsewhere.</li>
+<li><strong>Be wary of unsolicited guides</strong> who offer to show you the way to a tannery or a "closing" market. A polite but firm "no, thank you" is enough.</li>
+</ul>
+{{fig:marrakech-souk-stalls|Souk stalls in the Marrakech medina, where many lanes are still grouped by trade.}}
+
+<h2 id="where-to-stay">Where to stay in Marrakech</h2>
+<p>Your choice of base shapes the trip more than any single sight.</p>
+<ul>
+<li><strong>The medina</strong> is the place for a riad: a traditional house built around an inner courtyard, often converted into a small guesthouse. You will be within walking distance of most monuments, but taxis cannot reach every door, so ask your riad to meet you on arrival.</li>
+<li><strong>Gueliz and Hivernage</strong>, the twentieth-century districts outside the walls, offer larger hotels, wider streets, cafés and easier taxi access.</li>
+<li><strong>The Palmeraie and the outskirts</strong> suit travellers who want a resort with gardens and pools and do not mind driving into town.</li>
+</ul>
+<p>For more on choosing between riads, hotels and guesthouses across the country, see the accommodation section of our <a href="/travel-tips/#accommodation">Morocco travel tips</a>.</p>
+
+<h2 id="getting-around">Getting there and getting around</h2>
+<p>Marrakech Menara Airport (RAK) sits a short drive from the medina. ONCF trains connect Marrakech with Casablanca, Rabat, Tangier and Fes, and long-distance coaches link it with most other cities. Inside the medina you will walk almost everywhere; for longer distances, the beige <em>petit taxis</em> should run on the meter, and if a driver declines, agree the fare before getting in.</p>
+<div class="callout"><strong>Good to know</strong><p>Many medina lanes are shared with mopeds, hand carts and donkeys. Keep to one side, and step aside when you hear "balak", which means "watch out".</p></div>
+
+<h2 id="food">What to eat</h2>
+<p>Evening food stalls on Jemaa el-Fnaa serve harira soup, grilled meats, snails in broth and fried fish; choose busy stalls where food is cooked to order. Look out for <strong>tanjia</strong>, a Marrakech speciality of meat slow-cooked in a clay urn, and for mint tea served almost everywhere. Our guide to <a href="/articles/moroccan-culture-traditions-food/">Moroccan culture, traditions and food</a> explains the dishes and the etiquette around them.</p>
+
+<h2 id="day-trips">Day trips from Marrakech</h2>
+<ul>
+<li><strong>The Atlas Mountains:</strong> the Ourika Valley and the village of Imlil, base for hikes towards Toubkal, are classic day trips. See our <a href="/destinations/atlas-mountains/">Atlas Mountains guide</a>.</li>
+<li><strong>The Agafay desert:</strong> a stony desert landscape within an hour of the city, popular for sunset dinners and camel rides when there is no time for the Sahara.</li>
+<li><strong>Essaouira:</strong> the walled Atlantic port is a long but rewarding day trip and even better overnight. See our <a href="/destinations/essaouira/">Essaouira guide</a>.</li>
+<li><strong>Aït Benhaddou and Ouarzazate:</strong> possible in a very long day over the Tizi n'Tichka pass, though they fit more naturally into a multi-day trip towards the <a href="/destinations/sahara-desert/">Sahara</a>.</li>
+</ul>
+
+<h2 id="when-to-visit">Best time to visit Marrakech</h2>
+<p>Spring (March to May) and autumn (September to November) bring warm days and comfortable evenings. Summer afternoons are often very hot, regularly above 35&nbsp;°C, so plan sightseeing for mornings and evenings. Winter days are usually mild and sunny, but nights can be cold, and many riads are not centrally heated, so pack a warm layer.</p>
+
+<h2 id="faq">Marrakech FAQ</h2>
+<div class="faq">
+<details><summary>How many days do you need in Marrakech?</summary><p>Three full days let you see the main monuments, explore the souks and gardens, and add a half-day or day trip. Two days cover the highlights at a faster pace.</p></details>
+<details><summary>Is Marrakech good for first-time visitors to Morocco?</summary><p>Yes. It has strong air connections, plenty of accommodation and a compact medina. Expect busy streets and persistent sales pitches; a calm, polite manner goes a long way.</p></details>
+<details><summary>Do I need a guide for the Marrakech medina?</summary><p>Not necessarily, but an officially licensed guide for a first half-day can help you understand the history and find your bearings. Book through your accommodation or a reputable agency rather than accepting offers on the street.</p></details>
+<details><summary>Can non-Muslims visit mosques in Marrakech?</summary><p>Non-Muslims cannot enter working mosques such as the Koutoubia, but they can visit historic religious buildings that are now monuments, such as Ben Youssef Madrasa.</p></details>
+</div>
+
+<h2 id="final-thoughts">Ready to plan your days in Marrakech?</h2>
+<p>Marrakech is at its best when you balance its headline monuments with slow mornings in a riad courtyard and unplanned walks through the souks. Once you have your base, use the city as a springboard for the mountains, the coast or the desert.</p>
+<div class="cta-box"><div><h3>Explore everything we cover on Marrakech</h3><p>Neighbourhoods, highlights and related guides in one place.</p></div><a class="btn btn--primary" href="/destinations/marrakech/">Open the Marrakech guide</a></div>
+""",
+related=["fes-medina-guide", "best-places-to-visit-in-morocco", "how-to-plan-a-trip-to-morocco"],
+external=("UNESCO World Heritage Centre: Medina of Marrakesh", "https://whc.unesco.org/en/list/331/"),
+),
+
+# ---------------------------------------------------------------------------
+dict(
+slug="fes-medina-guide",
+title="Discovering the Historic Medina of Fes",
+seo_title="Fes Medina Guide: History, Sights, Tanneries & Tips",
+desc="A practical guide to the medina of Fes: its history, the madrasas, Chouara tannery and souks worth seeking out, how to navigate Fes el-Bali and where to stay.",
+category="Destination Guide", category_url="/travel-guides/",
+image="fes-medina-aerial-tanneries",
+published="2026-12-05", updated=None,
+destinations=["fes"],
+intro="Fes el-Bali, the old walled city of Fes, is one of the largest and best-preserved medieval medinas in the Arab world. Here is how to understand it, what to see and how to explore its lanes without feeling overwhelmed.",
+key_answer="<p><strong>In short:</strong> allow two full days for Fes. Enter through Bab Bou Jeloud, follow Talaa Kebira down to the Qarawiyyin area, visit Bou Inania and Al-Attarine madrasas, see Chouara tannery from a terrace, and finish with the view from the Marinid Tombs at sunset. Hire a licensed guide for your first morning; the lanes are a maze.</p>",
+body="""
+<h2 id="history">A short history of Fes</h2>
+<p>Fes was founded in 789 by Idris I and expanded by his son Idris II in the early ninth century, making it the oldest of Morocco's imperial cities. Families from Kairouan and from Andalusia settled on either bank of the Fes river, and the city grew into a centre of learning, trade and craftsmanship. In 859 Fatima al-Fihri founded the Qarawiyyin, widely cited as one of the oldest continuously operating institutions of learning in the world.</p>
+<p>Under the Marinid dynasty in the thirteenth and fourteenth centuries, Fes reached a golden age: the Marinids built the new royal city of Fes el-Jdid in 1276 and endowed the madrasas that visitors admire today. The old city, Fes el-Bali, was inscribed as a UNESCO World Heritage Site in 1981.</p>
+
+<h2 id="understanding-the-medina">Understanding Fes el-Bali</h2>
+<p>The medina is often described as one of the world's largest car-free urban areas. Goods still move by hand cart, mule and donkey, and the lanes follow the slope of the valley down towards the river. Two main arteries help with orientation:</p>
+<ul>
+<li><strong>Talaa Kebira</strong> runs from Bab Bou Jeloud down to the Qarawiyyin area and passes many of the main sights.</li>
+<li><strong>Talaa Seghira</strong> runs roughly parallel and is a useful alternative route back up.</li>
+</ul>
+<p>When you are lost, which will happen, remember that walking downhill generally leads towards the Qarawiyyin and walking uphill leads back to the gates.</p>
+
+<h2 id="top-sights">The sights not to miss</h2>
+<h3>Bab Bou Jeloud</h3>
+<p>The most photographed gate in Fes was built in 1913. Its outer face is decorated in blue tiles, the colour associated with Fes, while the inner side is green, the colour of Islam. It is the natural starting point for a first walk.</p>
+<h3>Bou Inania Madrasa</h3>
+<p>Built between 1350 and 1355 for the Marinid sultan Abu Inan Faris, Bou Inania is one of the few religious buildings in Fes open to non-Muslim visitors. Its carved cedar, stucco and tilework rank among the finest in the country.</p>
+<h3>Al-Attarine Madrasa</h3>
+<p>Smaller than Bou Inania and completed in the 1320s, Al-Attarine sits beside the spice and perfume market that gives it its name. Its courtyard is a masterclass in Marinid decoration.</p>
+{{fig:fes-carved-woodwork-detail|Carved cedar and plaster: the decorative crafts of Fes are still practised in the medina today.}}
+<h3>The Qarawiyyin</h3>
+<p>The mosque and university are closed to non-Muslims, but you can glimpse the courtyard through the main doorways. Be discreet and avoid photographing worshippers.</p>
+<h3>Nejjarine Museum of Wooden Arts and Crafts</h3>
+<p>Housed in a restored caravanserai, or funduq, this museum presents Moroccan woodwork, and its rooftop café offers a rare open view in the middle of the medina.</p>
+<h3>Chouara tannery</h3>
+<p>One of the oldest tanneries in Fes, Chouara is still worked by hand, with hides soaked in rows of stone vats. You view it from the terraces of the surrounding leather shops; entry is usually free with the expectation that you will at least browse, and staff often hand out sprigs of mint to soften the smell.</p>
+{{fig:fes-leather-tanneries|Chouara tannery: hides are soaked and dyed in stone vats, a craft Fes has practised for centuries.}}
+<h3>Fes el-Jdid, the Mellah and the Royal Palace gates</h3>
+<p>The Marinid "new Fes" includes the former Jewish quarter, the Mellah, with its distinctive balconied houses, and the monumental brass doors of the Royal Palace, Dar el-Makhzen. The palace itself is not open to the public.</p>
+<h3>Marinid Tombs viewpoint</h3>
+<p>The ruined tombs on the hill north of the medina offer the classic panorama of Fes el-Bali, especially at sunset when the calls to prayer echo across the valley.</p>
+
+<div class="table-wrap"><table>
+<caption>A two-day plan for Fes</caption>
+<thead><tr><th scope="col">When</th><th scope="col">Plan</th></tr></thead>
+<tbody>
+<tr><td>Day 1 morning</td><td>Bab Bou Jeloud, Bou Inania Madrasa, Talaa Kebira, Al-Attarine Madrasa, Qarawiyyin doorways</td></tr>
+<tr><td>Day 1 afternoon</td><td>Nejjarine Museum, Seffarine (metalworkers') square, Chouara tannery</td></tr>
+<tr><td>Day 1 sunset</td><td>Marinid Tombs viewpoint</td></tr>
+<tr><td>Day 2 morning</td><td>Fes el-Jdid, the Mellah and the Royal Palace gates</td></tr>
+<tr><td>Day 2 afternoon</td><td>Craft workshops, a cooking class or a hammam</td></tr>
+</tbody></table></div>
+
+<h2 id="crafts">Crafts and shopping</h2>
+<p>Fes is known for leather, brass and copperware, embroidered textiles, cedar woodwork and blue-and-white pottery. Around Seffarine square you can hear metalworkers hammering trays and cauldrons. As in Marrakech, bargaining is normal; take your time and compare before you buy. Read more about these traditions in our guide to <a href="/articles/moroccan-culture-traditions-food/">Moroccan culture, traditions and food</a>.</p>
+
+<h2 id="practical-tips">Practical tips for exploring the medina</h2>
+<ul>
+<li><strong>Hire a licensed guide for your first visit.</strong> Ask your accommodation to arrange an official guide who carries a badge. Agree the duration and whether shop visits are included.</li>
+<li><strong>Decline unofficial guides politely.</strong> Young men may offer directions and then ask for payment or steer you to shops.</li>
+<li><strong>Carry small change</strong> for snacks, tips and tannery terraces; card payment is not widely accepted in the lanes.</li>
+<li><strong>Wear comfortable shoes</strong>: the lanes are steep, uneven and slippery after rain.</li>
+<li><strong>Dress modestly</strong>, particularly near religious sites.</li>
+</ul>
+
+<h2 id="where-to-stay">Where to stay in Fes</h2>
+<p>Staying in a riad or a dar (a traditional townhouse) inside Fes el-Bali gives you early-morning access to quiet lanes and rooftop views. Choose one near Bab Bou Jeloud or another gate if you have heavy luggage. The Ville Nouvelle, the modern district built in the twentieth century, has larger hotels, wider avenues and better taxi access.</p>
+
+<h2 id="getting-there">Getting there and day trips</h2>
+<p>Fes–Saïss Airport (FEZ) lies south of the city. ONCF trains link Fes with Meknes, Rabat, Casablanca, Tangier and Marrakech. Popular day trips include Meknes, another imperial city and UNESCO site, and the Roman ruins of Volubilis near the hilltop town of Moulay Idriss Zerhoun. Fes is also a common starting point for desert tours to Merzouga; see <a href="/articles/sahara-desert-morocco-guide/">what to know before visiting the Sahara</a>.</p>
+
+<h2 id="faq">Fes FAQ</h2>
+<div class="faq">
+<details><summary>How many days should I spend in Fes?</summary><p>Two full days is a good minimum for the medina. Add a third day for Meknes and Volubilis.</p></details>
+<details><summary>Fes or Marrakech: which is better for a first trip?</summary><p>Marrakech is livelier and easier for a first contact with Morocco; Fes feels more historic and less adapted to tourism. If you can, visit both. Our <a href="/destinations/marrakech/">Marrakech guide</a> helps you compare.</p></details>
+<details><summary>Is it easy to get lost in the Fes medina?</summary><p>Yes. Offline maps help, but signal can be weak in narrow lanes. Note the gate you entered by and ask shopkeepers rather than accepting paid guidance from strangers.</p></details>
+</div>
+
+<h2 id="final-thoughts">Is Fes right for your Morocco trip?</h2>
+<p>If you are drawn to history, craftsmanship and a medina that still runs on its own rhythm, Fes deserves at least two days. Go slowly, accept that you will get lost, and let the city's workshops and courtyards reveal themselves.</p>
+<div class="cta-box"><div><h3>See our complete Fes destination guide</h3><p>History, highlights and related articles for planning your stay.</p></div><a class="btn btn--primary" href="/destinations/fes/">Open the Fes guide</a></div>
+""",
+related=["marrakech-travel-guide", "moroccan-culture-traditions-food", "sahara-desert-morocco-guide"],
+external=("UNESCO World Heritage Centre: Medina of Fez", "https://whc.unesco.org/en/list/170/"),
+),
+
+# ---------------------------------------------------------------------------
+dict(
+slug="sahara-desert-morocco-guide",
+title="What to Know Before Visiting the Sahara Desert in Morocco",
+seo_title="Sahara Desert Morocco Guide: Merzouga, Erg Chigaga & Tips",
+desc="Everything to know before a Sahara trip in Morocco: Merzouga vs Erg Chigaga vs Zagora, how to get there, how long you need, desert camps, what to pack and when to go.",
+category="Desert Travel", category_url="/things-to-do/",
+image="sahara-camel-caravan-dunes",
+published="2026-12-09", updated=None,
+destinations=["sahara-desert"],
+intro="A night among the dunes is high on most Morocco wish lists, but distances are long and options vary widely. This guide explains where the dunes are, how to reach them, what a desert camp is really like and how to prepare.",
+key_answer="<p><strong>In short:</strong> Morocco's best-known dune seas are <strong>Erg Chebbi</strong> near Merzouga, the most accessible, and <strong>Erg Chigaga</strong> beyond M'Hamid, more remote and reached by 4x4. From Marrakech, plan three days and two nights; from Fes, two days is possible but three is more relaxed. Go between October and April, and pack warm layers for cold desert nights.</p>",
+body="""
+<h2 id="where-are-the-dunes">Where are the dunes in Morocco?</h2>
+<p>Most of Morocco's desert is stony plateau, called hamada, rather than sand. The classic sand dunes, or ergs, are concentrated in a few areas in the south-east of the country:</p>
+<ul>
+<li><strong>Erg Chebbi (Merzouga):</strong> a compact sea of orange dunes rising to around 150 metres, with paved road access to the edge of the sand and a wide choice of camps.</li>
+<li><strong>Erg Chigaga (beyond M'Hamid):</strong> a larger and more isolated dune field reached by off-road tracks, usually by 4x4. Fewer visitors and a stronger sense of remoteness.</li>
+<li><strong>Zagora and Tinfou:</strong> smaller dunes that make a shorter round trip from Marrakech possible, but they do not offer the scale of the large ergs.</li>
+</ul>
+
+<div class="table-wrap"><table>
+<caption>Comparing Morocco's main desert destinations</caption>
+<thead><tr><th scope="col"></th><th scope="col">Erg Chebbi (Merzouga)</th><th scope="col">Erg Chigaga</th><th scope="col">Zagora</th></tr></thead>
+<tbody>
+<tr><th scope="row">Dune scale</th><td>Tall, dramatic dunes</td><td>Extensive dune field</td><td>Small dunes</td></tr>
+<tr><th scope="row">Access</th><td>Paved road to the dunes</td><td>4x4 on desert tracks</td><td>Paved road</td></tr>
+<tr><th scope="row">Typical trip from Marrakech</th><td>3 days / 2 nights</td><td>3 days / 2 nights</td><td>2 days / 1 night</td></tr>
+<tr><th scope="row">From Fes</th><td>2–3 days</td><td>Rarely combined</td><td>Rarely combined</td></tr>
+<tr><th scope="row">Atmosphere</th><td>Many camps and services</td><td>Remote and quiet</td><td>Short taste of the desert</td></tr>
+</tbody></table></div>
+
+<h2 id="getting-there">How to get to the Sahara</h2>
+<h3>From Marrakech</h3>
+<p>The road to Merzouga is roughly 550 kilometres and crosses the High Atlas via the Tizi n'Tichka pass, at about 2,260 metres. Few people drive it in one go: most itineraries stop at Aït Benhaddou, Ouarzazate and the Dades or Todra gorges, which is why three-day tours are standard. Our <a href="/destinations/atlas-mountains/">Atlas Mountains guide</a> covers the mountain section of the route.</p>
+<h3>From Fes</h3>
+<p>The route south from Fes is a little shorter. It passes the cedar forests of the Middle Atlas around Ifrane and Azrou, where Barbary macaques are often seen, then descends through Midelt and the Ziz Valley. A two-day trip is feasible, three days less rushed. See our <a href="/articles/fes-medina-guide/">Fes medina guide</a> if you are starting there.</p>
+<h3>Other options</h3>
+<p>Errachidia airport is the closest to Merzouga, and Ouarzazate and Zagora also have airports. Supratours runs coach services to Merzouga, and renting a car is straightforward on paved roads, but never drive into the sand without a guide and a suitable vehicle.</p>
+
+<h2 id="how-long">How long do you need?</h2>
+<p>One night in a desert camp is the minimum, but two nights in the region are better: you arrive tired after a long drive, and the second day lets you see sunrise, explore the dunes on foot and visit nearby villages such as Khamlia, known for its Gnawa music. Day trips to the large ergs from Marrakech or Fes are not realistic.</p>
+{{fig:erg-chebbi-lone-hiker|Walking in Erg Chebbi: the dunes near Merzouga are easy to explore on foot early in the morning.}}
+
+<h2 id="desert-camps">What a desert camp is like</h2>
+<p>Camps range from simple Berber tents with shared facilities to comfortable "luxury" camps with private bathrooms, beds and electricity. Most stays include dinner, often tagine and music around a fire, followed by breakfast. Arrival is commonly by dromedary at sunset, with luggage taken separately by vehicle.</p>
+<ul>
+<li><strong>Ask what is included:</strong> private or shared bathroom, heating or blankets in winter, transport of luggage, sunrise excursion.</li>
+<li><strong>Check animal welfare:</strong> camels should look healthy, be unburdened by excessive loads and rest between rides. Choose operators who take this seriously.</li>
+<li><strong>Respect the environment:</strong> carry out your rubbish and avoid leaving plastic in the dunes.</li>
+</ul>
+
+<h2 id="best-time">Best time to visit the desert</h2>
+<p>October to April is the most comfortable period. Days are warm and nights can be very cold in December and January, sometimes close to freezing. Summer daytime temperatures often exceed 40&nbsp;°C, so if you travel then, plan activities for early morning and evening. Spring can bring sandy winds that reduce visibility.</p>
+
+<h2 id="what-to-pack">What to pack</h2>
+<div class="table-wrap"><table>
+<caption>Desert packing list</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Warm layers and a hat</td><td>Desert nights get cold, especially in winter.</td></tr>
+<tr><td>Scarf or cheche</td><td>Protects against sun and wind-blown sand.</td></tr>
+<tr><td>Sunglasses and high-factor sunscreen</td><td>Light reflects strongly off the sand.</td></tr>
+<tr><td>Headlamp</td><td>Camps can be dark at night away from the main tent.</td></tr>
+<tr><td>Small overnight bag</td><td>Main luggage often stays in the vehicle.</td></tr>
+<tr><td>Reusable water bottle</td><td>Stay hydrated and cut plastic waste.</td></tr>
+<tr><td>Power bank</td><td>Charging may be limited in simpler camps.</td></tr>
+</tbody></table></div>
+
+<h2 id="choosing-a-tour">Choosing a desert tour</h2>
+<p>Shared group tours are the most economical; private tours offer flexibility over stops and pace. Before you book, compare the number of driving hours per day, the type of camp, group size and what is included. Licensed operators and clear written itineraries are good signs. For broader planning advice, read <a href="/articles/how-to-plan-a-trip-to-morocco/">how to plan a trip to Morocco</a>.</p>
+{{fig:merzouga-camel-caravan-sunset|A camel caravan crossing a dune ridge near Merzouga at sunset.}}
+
+<h2 id="faq">Sahara FAQ</h2>
+<div class="faq">
+<details><summary>Is a Sahara trip from Marrakech worth it?</summary><p>For most travellers, yes, as long as you accept long driving days. The route itself, with the High Atlas, kasbahs and gorges, is a highlight, not just the night in the dunes.</p></details>
+<details><summary>Can I visit the Sahara in summer?</summary><p>You can, but it is extremely hot. Choose a camp with good shade, keep activities to early morning and evening, and drink plenty of water.</p></details>
+<details><summary>Merzouga or Erg Chigaga?</summary><p>Choose Merzouga for easier access and more choice of camps; choose Erg Chigaga for remoteness and fewer people, accepting a 4x4 journey.</p></details>
+<details><summary>Is the desert safe?</summary><p>Organised trips with reputable operators are generally safe. The main risks are heat, dehydration and driving into sand without experience.</p></details>
+</div>
+
+<h2 id="final-thoughts">Which desert experience suits you?</h2>
+<p>If you want the classic image of towering dunes with reliable road access, Merzouga is the easiest choice. If solitude matters more than convenience, Erg Chigaga repays the extra effort. Either way, give the journey enough time to enjoy the landscapes on the way.</p>
+<div class="cta-box"><div><h3>Plan your desert journey</h3><p>Routes, seasons and related guides for the Moroccan Sahara.</p></div><a class="btn btn--primary" href="/destinations/sahara-desert/">Open the Sahara guide</a></div>
+""",
+related=["best-places-to-visit-in-morocco", "how-to-plan-a-trip-to-morocco", "marrakech-travel-guide"],
+external=("Visit Morocco, the official tourism website", "https://www.visitmorocco.com/en"),
+),
+
+# ---------------------------------------------------------------------------
+dict(
+slug="moroccan-culture-traditions-food",
+title="Moroccan Culture: Traditions, Food and Everyday Life",
+seo_title="Moroccan Culture Guide: Traditions, Food, Etiquette & Daily Life",
+desc="An introduction to Moroccan culture for travellers: languages, faith and festivals, mint tea and the dishes to try, crafts, music, hammams and everyday etiquette.",
+category="Culture", category_url="/culture/",
+image="moroccan-mint-tea-set",
+published="2026-12-12", updated=None,
+destinations=["marrakech", "fes"],
+intro="Morocco's culture blends Amazigh, Arab, Andalusian, African and Mediterranean influences. Understanding a few of its customs, from how tea is served to how meals are shared, makes every encounter richer.",
+key_answer="<p><strong>In short:</strong> Moroccan culture is built on hospitality, family and faith. Expect to be offered mint tea, eat with your right hand when sharing a dish, dress modestly outside beach resorts, ask before photographing people, and learn a few words of greeting. Arabic and Amazigh are the official languages; French is widely used.</p>",
+body="""
+<h2 id="identity">A layered identity</h2>
+<p>The Amazigh (Berber) peoples are the original inhabitants of North Africa, and their languages, music and crafts remain central to Moroccan identity, especially in the mountains and the south. Arab dynasties, Andalusian refugees, trans-Saharan trade and, later, French and Spanish colonial rule all left their mark on the country.</p>
+<p>The 2011 constitution recognises both Arabic and Amazigh (Tamazight) as official languages. In everyday life most people speak Moroccan Arabic, known as Darija; French is common in business and education, and Spanish is heard in parts of the north. Since 2024, the Amazigh New Year, Yennayer, has been an official national holiday.</p>
+
+<h2 id="faith">Faith and the rhythm of the day</h2>
+<p>Islam shapes daily life in Morocco. The call to prayer sounds five times a day, Friday is the most important day of communal prayer, and the holy month of Ramadan changes the rhythm of the whole country: many restaurants close during daylight hours, and streets come alive after sunset when families break the fast, traditionally with dates and harira soup. Major celebrations include Eid al-Fitr at the end of Ramadan and Eid al-Adha.</p>
+<p>Non-Muslims generally cannot enter mosques in Morocco. The Hassan II Mosque in Casablanca is a notable exception, open to visitors on guided tours.</p>
+
+<h2 id="hospitality">Hospitality and mint tea</h2>
+<p>Being offered tea is a gesture of welcome, whether in a family home, a carpet shop or a desert camp. Moroccan mint tea is made with green tea, fresh mint and, usually, generous amounts of sugar, and it is poured from a height to create a light foam. It is polite to accept at least one glass.</p>
+{{fig:moroccan-tea-ceremony-tafilalet|Serving tea in decorated glasses, a daily ritual of hospitality across Morocco.}}
+
+<h2 id="food">Moroccan food: dishes to try</h2>
+<p>Moroccan cuisine is built on slow cooking, spices such as cumin, saffron, ginger and cinnamon, preserved lemons and olives, and the combination of sweet and savoury flavours.</p>
+<div class="table-wrap"><table>
+<caption>Classic Moroccan dishes</caption>
+<thead><tr><th scope="col">Dish</th><th scope="col">What it is</th><th scope="col">When you'll find it</th></tr></thead>
+<tbody>
+<tr><td>Tagine</td><td>A slow-cooked stew named after the conical clay pot it is cooked in; chicken with preserved lemon and olives is a classic.</td><td>Everywhere, every day</td></tr>
+<tr><td>Couscous</td><td>Steamed semolina topped with vegetables and meat.</td><td>Traditionally the Friday family meal</td></tr>
+<tr><td>Harira</td><td>A tomato, lentil and chickpea soup.</td><td>Breaking the fast in Ramadan, and all year</td></tr>
+<tr><td>Pastilla (bastilla)</td><td>A flaky pastry pie, often filled with pigeon or chicken, almonds and cinnamon.</td><td>Celebrations and restaurants</td></tr>
+<tr><td>Tanjia</td><td>Meat slow-cooked in a clay urn in the embers of a hammam furnace.</td><td>A Marrakech speciality</td></tr>
+<tr><td>Msemen and amlou</td><td>Layered flatbread; a spread of argan oil, almonds and honey.</td><td>Breakfast</td></tr>
+</tbody></table></div>
+<p>In 2020 UNESCO inscribed the knowledge and practices around couscous, shared by Morocco, Algeria, Mauritania and Tunisia, on its list of Intangible Cultural Heritage. The practices surrounding the argan tree of south-west Morocco were recognised in 2014.</p>
+{{fig:moroccan-couscous-lamb|Couscous with lamb, vegetables and chickpeas, traditionally shared from one large dish.}}
+
+<h2 id="table-etiquette">Table etiquette</h2>
+<ul>
+<li>Wash your hands before eating; a basin and jug are often brought to the table.</li>
+<li>Eat from the section of the shared dish in front of you, using your right hand or a piece of bread as a scoop.</li>
+<li>Bread is considered a blessing and should not be wasted or thrown away carelessly.</li>
+<li>Your host will keep offering more food. Saying you are full, politely and more than once, is perfectly acceptable.</li>
+</ul>
+
+<h2 id="crafts-and-architecture">Crafts and architecture</h2>
+<p>Moroccan craftsmanship is visible everywhere: geometric <strong>zellige</strong> tilework, carved plaster and cedar, polished <strong>tadelakt</strong> lime plaster, hand-knotted and woven carpets, leather, brass lanterns and painted ceramics. Traditional houses, called riads and dars, turn inward around a courtyard, offering privacy and cool air. Our guides to the medinas of <a href="/articles/fes-medina-guide/">Fes</a> and <a href="/articles/marrakech-travel-guide/">Marrakech</a> show where to see these crafts being made.</p>
+
+<h2 id="music">Music and festivals</h2>
+<p><strong>Gnawa</strong> music, rooted in the spiritual traditions of communities of sub-Saharan origin, is known for its hypnotic rhythms played on the guembri lute and metal castanets called qraqeb; UNESCO inscribed Gnawa as Intangible Cultural Heritage in 2019, and Essaouira hosts an annual Gnaoua festival. Amazigh music, Andalusian classical music and the equestrian tradition of <strong>tbourida</strong>, or fantasia, are also important parts of Moroccan cultural life.</p>
+{{fig:moroccan-musicians-traditional-dress|Musicians in traditional dress performing with frame drums.}}
+
+<h2 id="hammam">The hammam</h2>
+<p>The public bathhouse is a weekly ritual for many Moroccans: steam, black olive soap and a vigorous scrub with a kessa glove. Neighbourhood hammams have separate hours or sections for men and women; spa hammams in hotels offer a gentler, private version for visitors.</p>
+
+<h2 id="etiquette">Everyday etiquette for visitors</h2>
+<ul>
+<li><strong>Greetings matter.</strong> "Salam alaikum" (peace be upon you) is a respectful greeting; "shukran" means thank you.</li>
+<li><strong>Dress modestly</strong> outside beach areas, covering shoulders and knees, particularly in rural areas and near religious sites.</li>
+<li><strong>Ask before photographing people.</strong> Some will decline or ask for a tip.</li>
+<li><strong>Use your right hand</strong> for eating and for passing or receiving things.</li>
+<li><strong>Public displays of affection</strong> are best kept discreet.</li>
+<li><strong>During Ramadan</strong>, avoid eating, drinking or smoking in public during the day as a courtesy.</li>
+</ul>
+
+<h2 id="faq">Moroccan culture FAQ</h2>
+<div class="faq">
+<details><summary>What language should I use in Morocco?</summary><p>A few words of Darija or Tamazight are warmly received. French is widely understood in cities, and English is increasingly common in tourist areas.</p></details>
+<details><summary>Is it rude to refuse tea in Morocco?</summary><p>Not rude, but accepting at least one glass is the gracious thing to do, especially when invited into a home.</p></details>
+<details><summary>Can tourists visit a hammam?</summary><p>Yes. Spa hammams are the easiest introduction; in a neighbourhood hammam, bring your own soap, glove and towel, and follow what locals do.</p></details>
+</div>
+
+<h2 id="final-thoughts">How can you experience Moroccan culture respectfully?</h2>
+<p>Slow down, accept invitations to tea, learn a few greetings and spend time in places where daily life happens: markets, cafés and neighbourhood bakeries. The more curiosity and respect you bring, the warmer the welcome tends to be.</p>
+<div class="cta-box"><div><h3>Discover more about Moroccan culture</h3><p>Food, architecture, traditions, history and crafts.</p></div><a class="btn btn--primary" href="/culture/">Explore Moroccan culture</a></div>
+""",
+related=["fes-medina-guide", "marrakech-travel-guide", "how-to-plan-a-trip-to-morocco"],
+external=("UNESCO Intangible Cultural Heritage: Gnawa", "https://ich.unesco.org/en/RL/gnawa-01170"),
+),
+
+# ---------------------------------------------------------------------------
+dict(
+slug="best-places-to-visit-in-morocco",
+title="Best Places to Visit in Morocco for First-Time Travelers",
+seo_title="Best Places to Visit in Morocco for First-Time Travellers",
+desc="The best places to visit in Morocco on a first trip: Marrakech, Fes, Chefchaouen, the Sahara, Essaouira, the Atlas Mountains and more, with sample 7, 10 and 14-day routes.",
+category="Itineraries", category_url="/travel-guides/",
+image="ait-benhaddou-ksar",
+published="2026-12-16", updated=None,
+destinations=["marrakech", "fes", "chefchaouen", "sahara-desert", "essaouira", "atlas-mountains"],
+intro="Morocco packs imperial cities, blue mountain towns, Atlantic ports, high peaks and Saharan dunes into a single country. These are the places that work best on a first visit, and how to combine them.",
+key_answer="<p><strong>In short:</strong> for a first trip, combine <strong>Marrakech</strong> and <strong>Fes</strong> for medinas and monuments, a night in the <strong>Sahara</strong> at Merzouga, a stay in <strong>Chefchaouen</strong> in the Rif mountains, and either the <strong>Atlas Mountains</strong> or coastal <strong>Essaouira</strong> to slow down. Ten to fourteen days lets you see most of these without rushing.</p>",
+body="""
+<h2 id="marrakech">1. Marrakech</h2>
+<p>The Red City is the easiest place to start: busy souks, the theatre of Jemaa el-Fnaa, palaces and gardens, and plenty of riads to choose from. It is also the best base for the High Atlas and the road south to the desert. Read our full <a href="/articles/marrakech-travel-guide/">Marrakech travel guide</a>.</p>
+
+<h2 id="fes">2. Fes</h2>
+<p>Founded in 789, Fes is Morocco's oldest imperial city, and its medina, Fes el-Bali, is a UNESCO World Heritage Site. Expect madrasas, tanneries and artisans' workshops in a car-free maze of lanes. Our guide to <a href="/articles/fes-medina-guide/">discovering the medina of Fes</a> explains how to explore it.</p>
+
+<h2 id="chefchaouen">3. Chefchaouen</h2>
+<p>Founded in 1471 in the Rif mountains, Chefchaouen is famous for its blue-washed lanes and relaxed pace. It is a good place to slow down between cities and a base for walks in the surrounding hills, including Talassemtane National Park. See our <a href="/destinations/chefchaouen/">Chefchaouen guide</a>.</p>
+{{fig:chefchaouen-blue-house|Blue walls and steps in Chefchaouen, the mountain town founded in the fifteenth century.}}
+
+<h2 id="sahara">4. The Sahara at Merzouga</h2>
+<p>A night in a desert camp among the dunes of Erg Chebbi is the experience many travellers remember most. It takes time to get there, so plan at least two nights in the south. Read <a href="/articles/sahara-desert-morocco-guide/">what to know before visiting the Sahara</a>.</p>
+
+<h2 id="essaouira">5. Essaouira</h2>
+<p>This fortified Atlantic port, laid out in the eighteenth century under Sultan Mohammed ben Abdallah, has a walkable medina inscribed by UNESCO in 2001, a working fishing harbour and a breezy, artistic atmosphere. Its steady winds make it popular for kitesurfing. See our <a href="/destinations/essaouira/">Essaouira guide</a>.</p>
+{{fig:essaouira-port-fort|Fishing boats in the port of Essaouira, beneath the eighteenth-century sea walls.}}
+
+<h2 id="atlas">6. The Atlas Mountains</h2>
+<p>The High Atlas rises within sight of Marrakech. Villages such as Imlil are bases for hiking, and Jebel Toubkal, at 4,167 metres the highest peak in North Africa, draws trekkers from spring to autumn. Our <a href="/destinations/atlas-mountains/">Atlas Mountains guide</a> covers the region.</p>
+
+<h2 id="ait-benhaddou">7. Aït Benhaddou and the kasbah route</h2>
+<p>The fortified village of Aït Benhaddou, a UNESCO site since 1987, is a striking example of earthen architecture and has appeared in many films. It sits on the road between Marrakech and the desert, together with Ouarzazate and the Dades and Todra gorges.</p>
+
+<h2 id="rabat-casablanca">8. Rabat and Casablanca</h2>
+<p>Rabat, the capital, is calmer than the other big cities, with the Kasbah of the Udayas, the Hassan Tower and a modern centre recognised by UNESCO. Casablanca, the economic capital, is home to the Hassan II Mosque, completed in 1993 and one of the few mosques in Morocco open to non-Muslim visitors on guided tours.</p>
+
+<h2 id="itineraries">Sample itineraries for a first trip</h2>
+<div class="table-wrap"><table>
+<caption>Three first-time routes through Morocco</caption>
+<thead><tr><th scope="col">Length</th><th scope="col">Route</th><th scope="col">Best for</th></tr></thead>
+<tbody>
+<tr><td>7 days</td><td>Marrakech (3 nights) → Atlas Mountains (1 night) → Aït Benhaddou and the road to Merzouga (2 nights, desert camp) → back towards Marrakech or on to Fes</td><td>A taste of the city, mountains and desert</td></tr>
+<tr><td>10 days</td><td>Marrakech (3 nights) → kasbah route and Merzouga (2 nights) → Fes (3 nights) → Chefchaouen (2 nights)</td><td>The classic loop of imperial cities and dunes</td></tr>
+<tr><td>14 days</td><td>Casablanca or Rabat (1 night) → Chefchaouen (2 nights) → Fes (3 nights) → Merzouga (2 nights) → Dades or Todra and Aït Benhaddou (2 nights) → Marrakech (3 nights) → Essaouira (1 night or more)</td><td>A full picture of Morocco at a comfortable pace</td></tr>
+</tbody></table></div>
+<p>Distances are larger than they look on a map, especially across the mountains, so avoid long drives on consecutive days where possible. For transport options, see the <a href="/travel-tips/#transportation">transportation section of our travel tips</a>.</p>
+{{fig:kasbah-palm-grove|Earthen kasbahs and palm groves line the routes between the High Atlas and the desert.}}
+
+<h2 id="faq">First-trip FAQ</h2>
+<div class="faq">
+<details><summary>How many days do you need for a first trip to Morocco?</summary><p>Seven days covers Marrakech, the mountains and the desert at a brisk pace. Ten to fourteen days lets you add Fes, Chefchaouen and the coast.</p></details>
+<details><summary>Where should I fly into?</summary><p>Fly into Marrakech for southern routes and the desert. Fly into Fes, Tangier or Casablanca if you plan to start in the north. An open-jaw ticket, arriving in one city and leaving from another, avoids backtracking.</p></details>
+<details><summary>What is the best region for a short trip?</summary><p>For four or five days, base yourself in Marrakech and add a day or overnight in the Atlas Mountains or Essaouira.</p></details>
+</div>
+
+<h2 id="final-thoughts">Where will your first Morocco trip begin?</h2>
+<p>There is no single right route. Choose two or three experiences that matter most to you, whether medinas, mountains, dunes or the coast, and build around them with enough time to enjoy each place.</p>
+<div class="cta-box"><div><h3>Browse all Moroccan destinations</h3><p>City and region guides to help you shape your route.</p></div><a class="btn btn--primary" href="/destinations/">Explore destinations</a></div>
+""",
+related=["how-to-plan-a-trip-to-morocco", "marrakech-travel-guide", "sahara-desert-morocco-guide"],
+external=("UNESCO World Heritage Centre: Morocco's World Heritage properties", "https://whc.unesco.org/en/statesparties/ma"),
+),
+
+# ---------------------------------------------------------------------------
+dict(
+slug="how-to-plan-a-trip-to-morocco",
+title="How to Plan a Trip to Morocco: Practical Travel Tips",
+seo_title="How to Plan a Trip to Morocco: Practical Travel Tips",
+desc="Plan your Morocco trip step by step: entry requirements, when to go, money, transport, where to stay, budgeting, connectivity, safety and cultural etiquette.",
+category="Travel Tips", category_url="/travel-tips/",
+image="atlas-mountains-winding-road",
+published="2026-12-19", updated="2026-12-27",
+destinations=["marrakech", "fes", "chefchaouen", "sahara-desert", "essaouira", "atlas-mountains"],
+intro="Planning a trip to Morocco is straightforward once you understand a few essentials: seasons, money, transport and local customs. This step-by-step guide covers what to sort out before you go and what to expect on arrival.",
+key_answer="<p><strong>In short:</strong> check entry requirements for your passport, travel in spring or autumn if you can, carry Moroccan dirhams in cash for medinas, use trains between the main cities and organised transport for the desert, book riads for atmosphere, and dress modestly. Always confirm official information before you travel, as rules and prices change.</p>",
+body="""
+<h2 id="entry-requirements">Step 1: Check entry requirements</h2>
+<p>Citizens of many countries, including the European Union, the United Kingdom, the United States, Canada and Australia, can currently enter Morocco without a visa for short tourist stays of up to 90 days. Requirements depend on your nationality and can change, so always confirm with the Moroccan embassy or consulate for your country before booking. Make sure your passport is valid for the whole stay; many travellers allow at least six months of validity to avoid problems with airlines.</p>
+
+<h2 id="when-to-go">Step 2: Choose when to go</h2>
+<div class="table-wrap"><table>
+<caption>Morocco by season</caption>
+<thead><tr><th scope="col">Season</th><th scope="col">What to expect</th><th scope="col">Good for</th></tr></thead>
+<tbody>
+<tr><td>Spring (Mar–May)</td><td>Warm days, green landscapes, wildflowers in the mountains</td><td>Cities, hiking, desert</td></tr>
+<tr><td>Summer (Jun–Aug)</td><td>Very hot inland and in the desert; milder on the Atlantic coast</td><td>Coast, high mountains</td></tr>
+<tr><td>Autumn (Sep–Nov)</td><td>Warm and settled weather, comfortable evenings</td><td>Everything</td></tr>
+<tr><td>Winter (Dec–Feb)</td><td>Mild sunny days, cold nights, snow on the High Atlas</td><td>Cities, desert days</td></tr>
+</tbody></table></div>
+<p>Ramadan follows the Islamic lunar calendar and moves about eleven days earlier each year. Travelling during Ramadan is perfectly possible and can be rewarding, but expect shorter opening hours and fewer daytime restaurants; check the dates for your travel year.</p>
+
+<h2 id="money">Step 3: Sort out money</h2>
+<ul>
+<li><strong>Currency:</strong> the Moroccan dirham (MAD) is a closed currency, which generally means you obtain it after arrival. Exchange offices at airports, banks and in town are easy to find; keep your receipts if you want to change money back when you leave.</li>
+<li><strong>ATMs</strong> are common in cities and towns, less so in villages and the desert.</li>
+<li><strong>Cash is essential</strong> in medinas, markets, small restaurants and taxis. Larger hotels and shops accept cards.</li>
+<li><strong>Tipping</strong> is customary for guides, drivers, porters and restaurant staff.</li>
+</ul>
+
+<h2 id="transportation">Step 4: Plan how you'll get around</h2>
+<div class="table-wrap"><table>
+<caption>Getting around Morocco</caption>
+<thead><tr><th scope="col">Option</th><th scope="col">Best for</th><th scope="col">Notes</th></tr></thead>
+<tbody>
+<tr><td>Train (ONCF)</td><td>Marrakech, Casablanca, Rabat, Fes, Meknes, Tangier</td><td>Comfortable and good value. The Al Boraq high-speed line links Tangier with Rabat and Casablanca.</td></tr>
+<tr><td>Long-distance coach</td><td>Routes trains don't cover, such as Chefchaouen, Essaouira and Merzouga</td><td>CTM and Supratours are the main national companies.</td></tr>
+<tr><td>Grand taxi</td><td>Short intercity hops</td><td>Shared taxis that leave when full; you can pay for all seats to travel privately.</td></tr>
+<tr><td>Petit taxi</td><td>Getting around within a city</td><td>Ask for the meter or agree the fare first.</td></tr>
+<tr><td>Rental car</td><td>Mountains, the south and the coast</td><td>Traffic drives on the right; avoid driving in medinas and at night on mountain roads.</td></tr>
+<tr><td>Private driver or tour</td><td>The desert route</td><td>Saves long self-drives; compare itineraries carefully.</td></tr>
+</tbody></table></div>
+<p>For desert-specific advice, read <a href="/articles/sahara-desert-morocco-guide/">what to know before visiting the Sahara</a>.</p>
+
+<h2 id="accommodation">Step 5: Choose where to stay</h2>
+<p>Morocco's signature stay is the <strong>riad</strong>, a traditional house around an inner courtyard, usually inside the medina. Other options include international hotels in the newer districts, <strong>kasbahs</strong> in the south, mountain guesthouses (gîtes) in the Atlas, and desert camps near the dunes.</p>
+{{fig:marrakech-riad-courtyard-pool|A riad courtyard in Marrakech: the inward-looking layout keeps the house quiet and cool.}}
+<ul>
+<li>Ask how to reach the property, since cars cannot enter most medinas.</li>
+<li>In winter, check whether rooms are heated.</li>
+<li>Read recent reviews for noise, especially near busy squares.</li>
+</ul>
+
+<h2 id="budget">Step 6: Set a realistic budget</h2>
+<p>Morocco suits a wide range of budgets. Instead of fixed figures, which change quickly, think in terms of the main cost categories and where you can save:</p>
+<ul>
+<li><strong>Accommodation</strong> is usually the largest expense; medina riads range from simple to luxurious.</li>
+<li><strong>Transport</strong>: trains and coaches are economical, while private drivers and desert tours cost considerably more.</li>
+<li><strong>Food</strong>: local cafés and food stalls are inexpensive, and restaurants in riads or upmarket districts cost more.</li>
+<li><strong>Entry fees and guides</strong> for monuments, museums and gardens add up over a trip.</li>
+<li><strong>Shopping</strong>: set a limit before you enter the souks.</li>
+</ul>
+<p>Check current prices directly with accommodation and transport providers when you plan.</p>
+
+<h2 id="practicalities">Step 7: Handle the practicalities</h2>
+<ul>
+<li><strong>Time zone:</strong> Morocco uses UTC+1 for most of the year and moves to UTC+0 during Ramadan.</li>
+<li><strong>Electricity:</strong> 220 V with European-style type C and E sockets.</li>
+<li><strong>Mobile data:</strong> local SIM cards from Maroc Telecom, Orange and inwi are sold at airports and shops; bring your passport to register.</li>
+<li><strong>Water:</strong> most visitors drink bottled or filtered water.</li>
+<li><strong>Insurance:</strong> travel insurance that covers medical care is strongly recommended.</li>
+<li><strong>Drones:</strong> do not bring one unless you have the required authorisation; drones can be confiscated at customs.</li>
+<li><strong>Emergency numbers:</strong> police 19, Royal Gendarmerie (outside cities) 177, fire and ambulance 15.</li>
+</ul>
+
+<h2 id="safety-etiquette">Step 8: Stay safe and respectful</h2>
+<p>Morocco welcomes millions of visitors each year, and most trips are trouble-free. Petty theft and persistent touts are the most common annoyances. Keep valuables out of sight, use licensed guides, agree prices in advance and stay polite but firm when you are not interested. Dress modestly, ask before photographing people and learn a few words of greeting; our guide to <a href="/articles/moroccan-culture-traditions-food/">Moroccan culture and traditions</a> explains the customs that matter most.</p>
+
+<h2 id="route">Step 9: Build your route</h2>
+<p>With the essentials in place, choose your destinations. Our list of the <a href="/articles/best-places-to-visit-in-morocco/">best places to visit for first-time travellers</a> includes sample 7, 10 and 14-day routes, and our destination guides for <a href="/destinations/marrakech/">Marrakech</a>, <a href="/destinations/fes/">Fes</a> and <a href="/destinations/chefchaouen/">Chefchaouen</a> go into detail.</p>
+{{fig:essaouira-spice-market|Spices in a Moroccan market: cash and a little bargaining go a long way in the souks.}}
+
+<h2 id="faq">Trip planning FAQ</h2>
+<div class="faq">
+<details><summary>Is Morocco suitable for independent travellers?</summary><p>Yes. Trains, coaches and accommodation are easy to book, and the main cities are well set up for visitors. Many independent travellers still choose an organised tour for the desert.</p></details>
+<details><summary>Should I book accommodation in advance?</summary><p>For popular riads and peak periods such as spring, autumn and year-end holidays, booking ahead is wise. Outside peak times you have more flexibility.</p></details>
+<details><summary>Can I use credit cards in Morocco?</summary><p>In hotels, larger restaurants and shops, yes. In medinas, markets and taxis, cash is the norm.</p></details>
+<details><summary>Is it easy to travel in Morocco without speaking French or Arabic?</summary><p>In tourist areas, English is increasingly common. Learning a few words of greeting and thanks is appreciated everywhere.</p></details>
+</div>
+
+<h2 id="final-thoughts">Ready to start planning your Morocco trip?</h2>
+<p>Settle your dates, entry requirements and money first, then choose a route that matches your pace. Leave a little slack in the schedule: some of the best moments in Morocco come from an unplanned glass of tea or a detour through a market.</p>
+<div class="cta-box"><div><h3>More practical advice for your trip</h3><p>Transport, accommodation, budgeting and the best time to visit.</p></div><a class="btn btn--primary" href="/travel-tips/">Read all travel tips</a></div>
+""",
+related=["best-places-to-visit-in-morocco", "sahara-desert-morocco-guide", "moroccan-culture-traditions-food"],
+external=("ONCF, Morocco's national railway (timetables and tickets)", "https://www.oncf.ma/en"),
+),
+]
