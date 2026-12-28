@@ -47,12 +47,12 @@ jobs:
           rm -rf tools/__pycache__
           touch .nojekyll
 
-      - name: Build the site and image placeholders
+      - name: Build the editorial journal (no photography)
         run: |
           pip install pillow
           npm install -g esbuild
-          python tools/make_placeholders.py
-          python tools/build.py
+          rm -rf assets/images
+          python tools/journal.py
           rm -rf tools/__pycache__
 
       - name: Commit restored files to the repository
