@@ -385,6 +385,7 @@ def build_article(a):
     dest_links = " · ".join(
         f'<a href="/destinations/{d["slug"]}/">{esc(d["name"])}</a>' for d in DESTINATIONS if d["slug"] in a["destinations"]
     )
+    dest_line = f'<p class="muted">Destinations in this guide: {dest_links}</p>' if dest_links else ""
     main = f"""<article>
 <div class="wrap">
 {breadcrumbs_html(crumbs)}
@@ -408,7 +409,7 @@ def build_article(a):
 <div class="prose">{body}
 {sources}
 </div>
-<p class="muted">Destinations in this guide: {dest_links}</p>
+{dest_line}
 {share}
 <div class="author-box"><img src="/assets/icons/mark.svg" width="54" height="54" alt="" loading="lazy"><div><strong>{AUTHOR}</strong><p>Our guides are researched and edited according to our <a href="/editorial-policy/">editorial policy</a>. Spotted something out of date? <a href="/contact/">Tell us</a>.</p></div></div>
 </div>
