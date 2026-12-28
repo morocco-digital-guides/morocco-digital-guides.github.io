@@ -537,4 +537,86 @@ body="""
 related=["best-places-to-visit-in-morocco", "sahara-desert-morocco-guide", "moroccan-culture-traditions-food"],
 external=("ONCF, Morocco's national railway (timetables and tickets)", "https://www.oncf.ma/en"),
 ),
+
+# ---------------------------------------------------------------------------
+dict(
+slug="wedding-catering-tangier-guide",
+title="Planning a Wedding or Celebration in Tangier: Traditions, Catering and What to Ask",
+seo_title="Wedding Catering in Tangier: Traditions, Menus & Tips",
+desc="How weddings and receptions work in Tangier and northern Morocco: henna nights, the neggafa, the traditional menu, service formats and questions to ask a traiteur.",
+category="Culture", category_url="/culture/",
+image="moroccan-mint-tea-set",
+published="2026-12-28", updated=None,
+destinations=[],
+intro="A Moroccan wedding is less a single party than a sequence of gatherings, and in Tangier and the North the food, the music and the timing all follow their own rhythm. Whether you are marrying into a Moroccan family, organising a celebration from abroad or simply invited as a guest, this guide explains how a celebration unfolds and how to choose the people who will feed everyone.",
+key_answer="<p><strong>In short:</strong> a wedding in Tangier usually spans several events, from the henna night to the main reception, with the main meal served late in the evening. In Morocco the caterer is called a <em>traiteur</em>, and a full-service traiteur often supplies the food, the waiting staff, the tableware and sometimes the decoration. Book early for summer dates, decide the service format before comparing quotes, and ask how many servers are planned per table.</p>",
+body="""
+<h2 id="how-a-wedding-unfolds">How a Moroccan wedding unfolds</h2>
+<p>Traditional Moroccan weddings developed as multi-day celebrations shared between two families. Today many couples compress them into two or three events, but the main stages remain recognisable across the country, including in Tangier.</p>
+<ul>
+<li><strong>The engagement (<em>khotba</em>)</strong>, when the families meet formally and gifts are exchanged.</li>
+<li><strong>The hammam and henna night</strong>, a gathering mostly for women in which a henna artist (<em>nqasha</em>) decorates the bride's hands and feet. It is often more intimate, with lighter food, pastries and mint tea.</li>
+<li><strong>The main reception</strong>, usually held in an events hall, a hotel or a family villa, where guests are welcomed with milk and dates, the bride appears in several successive outfits and the couple are carried on the <em>amaria</em>, a decorated platform.</li>
+</ul>
+<p>The <em>neggafa</em> deserves a special mention: she manages the bride's outfit changes, jewellery and entrances, and her timing shapes the rhythm of the whole night. For broader context on hospitality, faith and etiquette, read our introduction to <a href="/articles/moroccan-culture-traditions-food/">Moroccan culture, traditions and food</a>.</p>
+
+<h2 id="tangier-and-the-north">What makes Tangier and the North different</h2>
+<p>Tangier sits on the Strait of Gibraltar, and its celebrations reflect that crossroads. Andalusian music, closely associated with northern cities such as Tetouan, is a frequent choice for the start of the evening before livelier bands take over. Seafood appears on menus more often than in inland cities, and many families in the region have relatives in Spain, France or Belgium, which shapes both the guest list and the calendar.</p>
+<p>That last point matters for planning: July and August are the peak wedding months, when relatives living abroad return home, so venues and caterers are booked far ahead. Winter in Tangier brings rain and wind off the sea, which makes indoor venues the safer choice from roughly November to March. Our <a href="/articles/how-to-plan-a-trip-to-morocco/#when-to-go">guide to choosing when to travel in Morocco</a> explains the seasons in more detail if you are inviting guests from abroad.</p>
+
+<h2 id="the-traiteur">The role of the traiteur</h2>
+<p>In Morocco the caterer is usually called a <em>traiteur</em>, from the French word, which is why searches such as "traiteur Tanger" or "service traiteur Tanger" are how most local families find one. The role is often wider than cooking: a full-service traiteur may supply the waiting staff, tables, chairs, linen, tableware, the welcome tea service and sometimes the decoration of the hall.</p>
+<p>Some houses go further and combine catering with wedding planning and scenography, so that a single team handles the menu, the bride's stage, the flowers and the lighting. In Tangier, <a href="https://luxuryeventsbyfouad.com/">Luxury Events by Fouad</a> is an example of this model: a wedding planner and traiteur offering decoration, Moroccan and international catering and event production across Tangier and the North, with one contact person from the first meeting to the last guest. Whoever you choose, the important question is the same: who is responsible on the night if something runs late?</p>
+
+<h2 id="the-menu">The traditional wedding menu</h2>
+<p>Menus vary by family and budget, but a classic northern Moroccan reception follows a familiar sequence:</p>
+<ol>
+<li><strong>Welcome:</strong> milk and dates for the guests, then mint tea with almond pastries such as <em>kaab el ghzal</em> (gazelle horns) and <em>ghriba</em>.</li>
+<li><strong>Pastilla:</strong> the sweet-savoury pie, traditionally made with pigeon or chicken and almonds; seafood pastilla is a popular choice in coastal cities.</li>
+<li><strong>The main dish:</strong> often roast lamb (<em>mechoui</em>) or a chicken tagine with preserved lemon and olives, sometimes followed by lamb with prunes and almonds.</li>
+<li><strong>Fruit and dessert:</strong> seasonal fruit platters, then a final round of tea and pastries late into the night.</li>
+</ol>
+<p>Increasingly, couples add an international buffet, a cocktail hour with canapés or a dessert table for younger guests and those who do not eat lamb. If you mix traditions, ask the traiteur whether the same kitchen team prepares both, or whether part of the menu is subcontracted.</p>
+
+<h2 id="service-formats">Choosing a service format</h2>
+<p>Deciding how food will be served comes before choosing the dishes, because it determines staffing, space and cost.</p>
+<div class="table-wrap"><table>
+<caption>Common reception formats compared</caption>
+<thead><tr><th scope="col">Format</th><th scope="col">Best for</th><th scope="col">What it requires</th><th scope="col">Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Seated dinner, shared platters</td><td>Traditional receptions</td><td>Plenty of waiting staff, round tables of 8–10</td><td>Keeping late courses hot after midnight</td></tr>
+<tr><td>Buffet</td><td>Mixed menus, large guest lists</td><td>Space for stations and queues, regular refills</td><td>Stations running out before the last guests eat</td></tr>
+<tr><td>Cocktail reception</td><td>Engagements, civil ceremonies, corporate events</td><td>Passed canapés, standing tables, a lighter schedule</td><td>Guests expecting a full meal</td></tr>
+<tr><td>Mixed format</td><td>Weddings with guests from abroad</td><td>Clear timing between cocktail, dinner and dessert</td><td>Confusing guests about when the main meal is served</td></tr>
+</tbody></table></div>
+
+<h2 id="questions-to-ask">Questions to ask before you book</h2>
+<ul>
+<li>How many servers do you plan for my number of guests, and who supervises them on the night?</li>
+<li>Are tableware, linen, the tea service and the set-up included, or quoted separately?</li>
+<li>Can we arrange a tasting, and will the dishes on the night come from the same kitchen?</li>
+<li>How do you handle a reception that runs past 2 a.m.? Is there an overtime charge?</li>
+<li>Do you work outside the city, in a villa or a venue elsewhere in the North?</li>
+<li>Who is my single contact person, and how do you coordinate with the hall, the band and the <em>neggafa</em>?</li>
+</ul>
+<div class="callout"><strong>Good to know</strong><p>Quotes in Morocco are usually given per guest. Compare what that price includes rather than the headline figure: staff, tableware, transport and decoration can make two similar-looking quotes very different.</p></div>
+
+<h2 id="guests-tips">Tips if you are a guest</h2>
+<p>Expect a long night. Receptions often start in the evening and the main meal can arrive close to midnight, so eat something beforehand if you are not used to late dinners. Dress smartly; for women, a caftan or <em>takchita</em> is always appreciated but never required of foreign guests. Gifts are commonly given to the couple, and you will rarely be expected to leave before the cake and the final tea. If you are travelling on to the blue city afterwards, our <a href="/destinations/chefchaouen/">Chefchaouen guide</a> covers the town a few hours south of Tangier.</p>
+
+<h2 id="faq">Tangier wedding catering FAQ</h2>
+<div class="faq">
+<details><summary>What does "traiteur" mean in Morocco?</summary><p>It is the usual word for a caterer. A Moroccan traiteur often provides the waiting staff, tableware and set-up as well as the food, and some also offer decoration and wedding planning.</p></details>
+<details><summary>How far ahead should you book a caterer in Tangier?</summary><p>For July and August dates, many families book six months to a year in advance. Outside the summer peak, a few months is often enough, but popular venues fill quickly at weekends.</p></details>
+<details><summary>What food is served at a Moroccan wedding?</summary><p>Typically milk and dates on arrival, mint tea and pastries, pastilla, a main course such as mechoui or chicken tagine with preserved lemon, then fruit and more pastries late in the night.</p></details>
+<details><summary>Can a wedding in Tangier mix Moroccan and international food?</summary><p>Yes. Many couples combine a traditional menu with an international buffet or a cocktail hour. Ask the caterer how both parts are prepared and served so the timing stays smooth.</p></details>
+</div>
+
+<h2 id="final-thoughts">What makes a celebration in Tangier memorable?</h2>
+<p>The best receptions in Tangier feel generous and unhurried: food that keeps coming, service that stays attentive late into the night and a rhythm that lets families enjoy each stage. Settle the format first, choose people who ask you detailed questions, and keep one person responsible for the whole evening.</p>
+<div class="cta-box"><div><h3>Discover more about Moroccan culture</h3><p>Traditions, food, crafts and everyday etiquette explained for travellers.</p></div><a class="btn btn--primary" href="/culture/">Explore Moroccan culture</a></div>
+""",
+related=["moroccan-culture-traditions-food", "how-to-plan-a-trip-to-morocco", "best-places-to-visit-in-morocco"],
+external=("Visit Morocco (Moroccan National Tourist Office): Tangier", "https://visitmorocco.com/tangier"),
+),
 ]
