@@ -34,6 +34,23 @@ TAGLINE = "Explore Morocco. Discover More."
 CONTACT_EMAIL = "YOUR-EMAIL@example.com"  # replace with the address you want readers to use
 BUILD_DATE = "2026-12-28"
 LOCALE = "en_GB"
+LOCALES = {"en": "en_GB", "fr": "fr_FR"}
+FR_MONTHS = ["janvier", "f\u00e9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\u00fbt", "septembre", "octobre", "novembre", "d\u00e9cembre"]
+# Interface labels for articles written in French (lang="fr"); English pages are unchanged.
+FR_LABELS = [
+    ('aria-label="Share this article"', 'aria-label="Partager cet article"'),
+    ('<span class="share-label">Share</span>', '<span class="share-label">Partager</span>'),
+    ('<span>Copy link</span>', '<span>Copier le lien</span>'),
+    ('<h2 id="sources-h">Further reading</h2>', '<h2 id="sources-h">Pour aller plus loin</h2>'),
+    ('Practical details such as opening hours, prices and entry rules change; please confirm them with official sources before you travel.', 'Les informations pratiques (horaires, tarifs, conditions) peuvent \u00e9voluer ; v\u00e9rifiez-les aupr\u00e8s des sources officielles.'),
+    ('<span>By <strong>', '<span>Par <strong>'),
+    ('<span>Published <time', '<span>Publi\u00e9 le <time'),
+    ('<span>Updated <time', '<span>Mis \u00e0 jour le <time'),
+    (' min read</span>', ' min de lecture</span>'),
+    ('<h2 id="toc-h">In this guide</h2>', '<h2 id="toc-h">Dans ce guide</h2>'),
+    ('Our guides are researched and edited according to our <a href="/editorial-policy/">editorial policy</a>. Spotted something out of date? <a href="/contact/">Tell us</a>.', 'Nos guides sont r\u00e9dig\u00e9s et v\u00e9rifi\u00e9s selon notre <a href="/editorial-policy/">charte \u00e9ditoriale</a>. Une information n\u2019est plus \u00e0 jour ? <a href="/contact/">\u00c9crivez-nous</a>.'),
+    ('<span class="kicker">Keep reading</span><h2 id="related-h">Related articles</h2></div><a class="text-link" href="/blog/">All articles</a>', '<span class="kicker">\u00c0 lire aussi</span><h2 id="related-h">Articles li\u00e9s</h2></div><a class="text-link" href="/blog/">Tous les articles</a>'),
+]
 
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
@@ -55,8 +72,10 @@ esc = html.escape
 
 
 # ---------------------------------------------------------------- helpers
-def fmt_date(iso):
+def fmt_date(iso, lang="en"):
     d = dt.date.fromisoformat(iso)
+    if lang == "fr":
+        return f"{d.day} {FR_MONTHS[d.month - 1]} {d.year}"
     return d.strftime("%-d %B %Y")
 
 
@@ -269,7 +288,7 @@ def relativize(doc, prefix):
 def render(path, title, description, main, current=None, crumbs=None, ld=None,
            og_type="website", og_image="sahara-dunes-golden-hour", preload=None,
            article_meta=None, in_sitemap=True, lastmod=BUILD_DATE, robots="index, follow",
-           out_name=None):
+           out_name=None, lang="en"):
     depth = path.strip("/").count("/") + 1 if path.strip("/") else 0
     if out_name == "404.html":
         prefix = BASE_PATH
@@ -295,7 +314,7 @@ def render(path, title, description, main, current=None, crumbs=None, ld=None,
     if article_meta:
         art_meta = "".join(f'<meta property="{k}" content="{esc(v)}">' for k, v in article_meta)
     doc = f"""<!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="{lang}" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -312,7 +331,7 @@ def render(path, title, description, main, current=None, crumbs=None, ld=None,
 {pre}
 <link rel="stylesheet" href="/assets/css/style.min.css">
 <meta property="og:site_name" content="{SITE_NAME}">
-<meta property="og:locale" content="{LOCALE}">
+<meta property="og:locale" content="{LOCALES.get(lang, LOCALE)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
@@ -422,6 +441,13 @@ def build_article(a):
 <div class="grid grid-3">{related}</div>
 </div>
 </section>"""
+    lang = a.get("lang", "en")
+    if lang == "fr":
+        for en, fr in FR_LABELS:
+            assert en in main or en.startswith("<span>Updated"), en
+            main = main.replace(en, fr)
+        main = main.replace(f'<time datetime="{a["published"]}">{fmt_date(a["published"])}</time></span>',
+                            f'<time datetime="{a["published"]}">{fmt_date(a["published"], "fr")}</time></span>', 1)
     ld = [{
         "@context": "https://schema.org",
         "@type": "BlogPosting",
@@ -434,14 +460,15 @@ def build_article(a):
         "publisher": {"@id": SITE_URL + "/#organization"},
         "mainEntityOfPage": {"@type": "WebPage", "@id": abs_url(path)},
         "articleSection": a["category"],
-        "inLanguage": "en",
+        "inLanguage": lang,
         "wordCount": word_count(a["body"]),
     }]
     meta = [("article:published_time", a["published"]), ("article:section", a["category"])]
     if a.get("updated"):
         meta.append(("article:modified_time", a["updated"]))
     render(path, a["seo_title"], a["desc"], main, current=None, crumbs=crumbs, ld=ld,
-           og_type="article", og_image=a["image"], article_meta=meta, lastmod=a.get("updated") or a["published"])
+           og_type="article", og_image=a["image"], article_meta=meta, lastmod=a.get("updated") or a["published"],
+           lang=lang)
 
 
 # ---------------------------------------------------------------- home
