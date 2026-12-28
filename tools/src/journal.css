@@ -1,0 +1,97 @@
+/* ---------------------------------------------------------------
+   Editorial journal layer: a typographic design with no photography.
+   Loaded after style.css and overrides the image-based components.
+   --------------------------------------------------------------- */
+:root{
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C76B45' stroke-width='1'%3E%3Crect x='28' y='28' width='40' height='40'/%3E%3Crect x='28' y='28' width='40' height='40' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='9'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Hero: typographic cover page */
+.hero{min-height:0;align-items:stretch;background:var(--navy-deep);border-bottom:4px solid var(--terracotta)}
+.hero::after{content:"";position:absolute;inset:0 0 0 auto;width:min(46%,620px);background:var(--pattern) center/96px;opacity:.22;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.hero-content{padding-top:clamp(4.5rem,10vw,8rem);padding-bottom:clamp(4rem,9vw,7rem);max-width:var(--wrap);width:100%}
+.hero-content>*{max-width:780px}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.4rem);line-height:1.04;letter-spacing:-.02em}
+.hero h1::after{content:"";display:block;width:72px;height:3px;background:var(--terracotta);margin-top:1.6rem}
+.hero p{color:rgba(255,255,255,.82)}
+.hero .kicker{display:flex;align-items:center;gap:.8rem}
+.hero .kicker::before{content:"";width:28px;height:1px;background:currentColor}
+@media (max-width:640px){.hero::after{width:100%;opacity:.08;-webkit-mask-image:none;mask-image:none}.hero{flex-direction:row}}
+
+/* Inner page headers: light masthead */
+.page-hero{background:var(--sand);color:var(--text);border-bottom:1px solid var(--line)}
+.page-hero::after{content:"";position:absolute;inset:0 0 0 auto;width:min(40%,520px);background:var(--pattern) center/96px;opacity:.16;-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.page-hero-inner{min-height:0;gap:clamp(2.4rem,6vw,4.5rem);padding-bottom:clamp(2.6rem,6vw,4.2rem)}
+.page-hero h1{color:var(--navy);font-size:clamp(2.4rem,5.4vw,4.4rem);letter-spacing:-.02em}
+.page-hero h1::after{content:"";display:block;width:64px;height:3px;background:var(--terracotta);margin-top:1.2rem}
+.page-hero p{color:var(--muted)}
+.page-hero .kicker--light{color:var(--terracotta-dark)}
+.breadcrumbs--light,.breadcrumbs--light a{color:var(--muted)}
+.breadcrumbs--light [aria-current]{color:var(--text)}
+.breadcrumbs--light li+li::before{color:#A9A39A}
+@media (max-width:640px){.page-hero::after{display:none}}
+
+/* Destination cards: numbered index entries */
+.grid:has(>.dest-card){counter-reset:dest}
+.dest-card{aspect-ratio:auto;background:var(--white);color:var(--text);border:1px solid var(--line);border-top:3px solid var(--navy);padding:clamp(1.6rem,3vw,2.2rem);display:flex;flex-direction:column;min-height:250px;counter-increment:dest;transition:border-color .25s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
+.dest-card::after{display:none}
+.dest-card::before{content:"No. " counter(dest,decimal-leading-zero);font-family:var(--serif);font-style:italic;color:var(--terracotta);font-size:1rem;margin-bottom:auto;padding-bottom:2.2rem}
+.dest-card-body{position:static;padding:0}
+.dest-card h3{color:var(--navy);font-size:clamp(1.7rem,2.6vw,2.1rem);margin:.15rem 0 .5rem}
+.dest-card p{color:var(--muted);font-size:.98rem}
+.dest-card-region{color:var(--terracotta-dark)}
+.dest-card-body::after{content:"Read the guide  →";display:block;margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.86rem;font-weight:600;color:var(--navy)}
+.dest-card:hover{color:var(--text);border-top-color:var(--terracotta);box-shadow:var(--shadow);transform:translateY(-3px)}
+.dest-card:hover h3{color:var(--terracotta-dark)}
+@media (max-width:640px){.dest-card{aspect-ratio:auto;min-height:0}}
+
+/* Article cards: text-led */
+.card{border-top:3px solid var(--line)}
+.card:hover{border-top-color:var(--terracotta)}
+.card-body{padding:clamp(1.5rem,2.6vw,2rem)}
+.card h3{font-size:clamp(1.35rem,2vw,1.6rem);line-height:1.22;margin-bottom:.8rem}
+.card p{font-size:.98rem}
+.card--featured{grid-template-columns:1fr;background:var(--navy);border:0;border-top:3px solid var(--terracotta)}
+.card--featured .card-body{padding:clamp(2rem,5vw,3.6rem);max-width:860px}
+.card--featured h3{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+.card--featured h3 a{color:var(--white)}
+.card--featured h3 a:hover{color:#F3C9B5}
+.card--featured .card-cat{color:#F3C9B5}
+.card--featured p{color:rgba(255,255,255,.8);font-size:1.08rem;max-width:640px}
+.card--featured .card-foot{border-top-color:rgba(255,255,255,.18);color:rgba(255,255,255,.7)}
+.card--featured .text-link{color:var(--white)}
+.card--featured::before{content:"Featured guide";display:block;padding:clamp(2rem,5vw,3.6rem) clamp(2rem,5vw,3.6rem) 0;font-family:var(--serif);font-style:italic;color:#F3C9B5;font-size:1.05rem}
+
+/* Culture themes on the homepage */
+.grid-5:has(>.tile){counter-reset:tile}
+.tile{aspect-ratio:auto;background:var(--white);color:var(--navy);border:1px solid var(--line);padding:1.5rem 1.3rem;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;counter-increment:tile;transition:border-color .25s var(--ease),background-color .25s var(--ease)}
+.tile::after{display:none}
+.tile::before{content:counter(tile,upper-roman);font-family:var(--serif);font-size:2.2rem;color:var(--terracotta);line-height:1}
+.tile span{position:static;font-size:1.35rem}
+.tile small{color:var(--muted)}
+.tile:hover{color:var(--navy);border-color:var(--terracotta);background:var(--bg)}
+@media (max-width:640px){.tile{aspect-ratio:auto;min-height:0;gap:1.2rem}}
+
+/* Sections that used to pair text with a photo */
+.split>:only-child,.two-col>:only-child{grid-column:1/-1;max-width:760px;margin-inline:auto;width:100%}
+.split{grid-template-columns:minmax(0,1fr)}
+section .split>div:only-child>h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
+
+/* Things to do: numbered journal entries */
+main{counter-reset:entry}
+.two-col>.prose:only-child{border-top:1px solid var(--line);padding-top:2.2rem}
+.two-col>.prose:only-child h2{counter-increment:entry;display:flex;flex-direction:column;gap:.5rem}
+.two-col>.prose:only-child h2::before{content:counter(entry,decimal-leading-zero);font-style:italic;font-size:1rem;color:var(--terracotta);letter-spacing:.05em}
+
+/* Article pages */
+.article-header{border-bottom:1px solid var(--line);position:relative}
+.article-header::after{content:"";position:absolute;left:0;bottom:-2px;width:96px;height:3px;background:var(--terracotta)}
+.article-header h1{font-size:clamp(2.4rem,5.6vw,4.4rem);letter-spacing:-.02em;line-height:1.06}
+.article-meta{border-top:0;padding-top:0}
+.prose>h2:first-child+p::first-letter{float:left;font-family:var(--serif);font-size:4.1em;line-height:.82;padding:.08em .12em 0 0;color:var(--terracotta)}
+.prose h2{padding-top:1.4rem;border-top:1px solid var(--line)}
+.prose h2:first-child{border-top:0;padding-top:0}
+.key-answer{border-left:3px solid var(--terracotta);background:var(--white);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Ornamental divider before the footer */
+.site-footer{border-top:4px solid var(--terracotta)}
