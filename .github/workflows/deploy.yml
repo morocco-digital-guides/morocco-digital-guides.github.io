@@ -1,0 +1,77 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Restore the assets folder structure
+        run: |
+          mkdir -p assets
+          for d in css js fonts icons images; do
+            if [ -d "$d" ]; then
+              mkdir -p "assets/$d"
+              cp -r "$d/." "assets/$d/"
+              rm -rf "$d"
+            fi
+          done
+          if [ -f marrakech-night-market-dusk-2400.webp ]; then
+            mv -f marrakech-night-market-dusk-2400.webp assets/images/
+          fi
+          rm -rf tools/__pycache__
+          touch .nojekyll
+
+      - name: Build the site and image placeholders
+        run: |
+          pip install pillow
+          npm install -g esbuild
+          python tools/make_placeholders.py
+          python tools/build.py
+          rm -rf tools/__pycache__
+
+      - name: Commit restored files to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Restore assets folder structure and missing files"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
