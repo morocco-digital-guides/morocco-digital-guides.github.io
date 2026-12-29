@@ -758,4 +758,70 @@ body="""
 related=["sahara-desert-morocco-guide", "fes-medina-guide", "how-to-plan-a-trip-to-morocco"],
 external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="circuito-10-dias-marruecos-desde-marrakech",
+lang="es",
+title="Circuito de 10 días por Marruecos desde Marrakech: ciudades imperiales y desierto",
+seo_title="Circuito de 10 días por Marruecos desde Marrakech",
+desc="Cómo es un circuito circular de diez días desde Marrakech por Rabat, el norte, Mequinez, Fez, el Sahara y Ait Ben Haddou: etapas, ritmo, qué incluye y cómo prepararlo.",
+category="Itineraries", category_url="/travel-guides/",
+image="fes-historic-city-panorama",
+published="2026-12-29", updated=None,
+destinations=[],
+intro="Para un primer viaje largo a Marruecos, diez días permiten algo que una semana no siempre logra: ver las cuatro ciudades imperiales, el norte azul y el desierto en un mismo recorrido, sin volver sobre los propios pasos. Esta guía explica cómo se organiza un circuito circular desde Marrakech, qué etapas lo componen y qué conviene saber antes de reservarlo.",
+key_answer="<p><strong>En resumen:</strong> un circuito de diez días desde Marrakech suele subir por la costa atlántica (Casablanca y Rabat) hasta Tánger, recorrer Chefchaouen, Volubilis, Mequinez y Fez, cruzar el Atlas Medio hasta el Sahara y volver por las gargantas del Todra, Ouarzazate y Ait Ben Haddou. Es un viaje completo pero con varias jornadas largas de carretera, por lo que la mayoría de viajeros lo hace con conductor.</p>",
+body="""
+<h2 id="por-que-circular">Por qué un circuito circular desde Marrakech</h2>
+<p>Marrakech es el aeropuerto con más conexiones del sur del país, y empezar y terminar allí simplifica los vuelos de ida y vuelta. El bucle evita repetir carreteras: se sube por la costa y el norte y se vuelve por el sur. Además, los dos días iniciales en la ciudad sirven para aclimatarse antes de las etapas largas. Si es tu primera vez en la ciudad roja, nuestra <a href="/articles/marrakech-travel-guide/">guía de Marrakech</a> (en inglés) te ayudará a aprovechar esos días.</p>
+
+<h2 id="etapas">Las etapas, una a una</h2>
+<div class="table-wrap"><table>
+<caption>Reparto habitual de un circuito de diez días desde Marrakech</caption>
+<thead><tr><th scope="col">Días</th><th scope="col">Etapa</th><th scope="col">Lo esencial</th></tr></thead>
+<tbody>
+<tr><td>1–2</td><td>Marrakech</td><td>Jemaa el-Fna, Koutoubia, palacios, jardín Majorelle</td></tr>
+<tr><td>3–4</td><td>Casablanca, Rabat y Tánger</td><td>Mezquita Hassan II, kasbah de los Oudayas, Torre Hassan</td></tr>
+<tr><td>5</td><td>Chefchaouen, Volubilis, Mequinez</td><td>Medina azul, ruinas romanas, Bab Mansour</td></tr>
+<tr><td>6</td><td>Fez</td><td>Fez el-Bali, medersas, curtidurías, Mellah</td></tr>
+<tr><td>7</td><td>Atlas Medio y Tafilalet</td><td>Ifrane, cedros de Azrou, Midelt, Erfoud</td></tr>
+<tr><td>8</td><td>Desierto y valles del sur</td><td>Dunas de Merzouga, Tinghir, gargantas del Todra, Kelaa M'Gouna</td></tr>
+<tr><td>9</td><td>Ouarzazate y Ait Ben Haddou</td><td>Kasbah de Taourirt, ksar UNESCO, Tizi n'Tichka</td></tr>
+<tr><td>10</td><td>Marrakech</td><td>Regreso</td></tr>
+</tbody></table></div>
+
+<h2 id="ciudades-imperiales">Las cuatro ciudades imperiales</h2>
+<p>El gran atractivo de esta duración es poder visitar las cuatro antiguas capitales: Marrakech, Rabat, Mequinez y Fez. Cada una tiene una personalidad distinta, de la animación de Marrakech al ambiente medieval de Fez. Para preparar la visita más larga, consulta nuestra <a href="/articles/fes-medina-guide/">guía de la medina de Fez</a> (en inglés).</p>
+
+<h2 id="desierto">El desierto</h2>
+<p>La llegada al Sahara se hace por el Atlas Medio, pasando por Ifrane y los bosques de cedros de Azrou, hasta el Tafilalet. En Merzouga, las dunas del Erg Chebbi se recorren en camello. Lee nuestra guía (en inglés) sobre <a href="/articles/sahara-desert-morocco-guide/">el desierto del Sahara en Marruecos</a> para saber qué esperar del campamento.</p>
+
+<h2 id="ritmo">El ritmo: jornadas largas y cómo llevarlas</h2>
+<ul>
+<li><strong>Días con más carretera:</strong> la subida de Casablanca a Tánger pasando por Rabat, la jornada de Tánger a Fez con tres paradas y la bajada de Fez al Tafilalet.</li>
+<li><strong>Cómo llevarlas:</strong> salir temprano, aprovechar las paradas para caminar y dejar la tarde libre cuando sea posible.</li>
+<li><strong>Si prefieres menos coche:</strong> una versión más corta, de una semana, puede empezar en Tánger y terminar en Marrakech; la explicamos en nuestra guía de la <a href="/articles/planificar-ruta-tanger-desierto-marrakech-una-semana/">ruta de Tánger a Marrakech por el Sahara</a>.</li>
+</ul>
+
+<h2 id="que-incluye">Qué suele incluir un circuito de este tipo</h2>
+<p>Los <a href="https://viajerosamarrakech.com/project/tour-de-10-dias-desde-marrakech/">tours al desierto desde Marrakech</a> de esta duración suelen incluir transporte privado con conductor, alojamiento en riad u hotel con desayuno y cena, paseo en camello y noche en campamento en las dunas. Almuerzos, bebidas, entradas a monumentos y propinas se pagan normalmente aparte.</p>
+<div class="callout"><strong>Conviene saber</strong><p>Antes de reservar, pide el itinerario día por día y confirma en qué noche se duerme en el desierto, qué tipo de carpa se ofrece y si las visitas guiadas de Fez y Marrakech están incluidas.</p></div>
+
+<h2 id="cuando">Cuándo hacerlo</h2>
+<p>Primavera y otoño son las mejores épocas para un circuito que combina costa, montaña y desierto. En invierno las noches del Sahara y del Atlas son frías; en verano, el calor del sur obliga a ajustar los horarios.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Diez días son suficientes para ver Marruecos?</summary><p>Para un primer viaje, sí: permiten ver las cuatro ciudades imperiales, el norte y el desierto. Quedan fuera la costa sur (Essaouira, Agadir) y algunos valles del Atlas.</p></details>
+<details><summary>¿En qué sentido conviene hacer el circuito?</summary><p>Ir primero al norte y dejar el desierto para el final funciona bien, porque las etapas del sur son las más cansadas y se termina cerca del aeropuerto.</p></details>
+<details><summary>¿Es mejor ir por libre?</summary><p>Es posible, pero implica muchas horas de conducción y reservar cada etapa. Un circuito con conductor simplifica la logística.</p></details>
+<details><summary>¿Se puede alargar?</summary><p>Sí: una noche extra en Fez o en el desierto, o unos días en Essaouira al final, son las ampliaciones más habituales.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Cómo dar el siguiente paso?</h2>
+<p>Empieza por fijar las fechas y el sentido del recorrido, y compara itinerarios concretos. El <a href="https://viajerosamarrakech.com/project/tour-de-10-dias-desde-marrakech/">Tour de 10 días desde Marrakech</a> de Viajeros a Marrakech, por ejemplo, publica este mismo bucle día por día, con guías de habla hispana y la lista de servicios incluidos, lo que facilita comparar propuestas antes de decidir.</p>
+""",
+related=["planificar-ruta-tanger-desierto-marrakech-una-semana", "marrakech-travel-guide", "fes-medina-guide"],
+external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
+),
 ]
