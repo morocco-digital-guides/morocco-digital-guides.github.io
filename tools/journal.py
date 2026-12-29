@@ -89,3 +89,7 @@ try:
 except Exception as exc:
     print("og image not generated:", exc)
 print(f"Journal build: {count} HTML files tidied.")
+
+# 5. On-page SEO pass (titles, descriptions, robots, FAQ schema).
+import seo  # noqa: E402
+seo.run(ROOT)
