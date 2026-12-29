@@ -824,4 +824,81 @@ body="""
 related=["planificar-ruta-tanger-desierto-marrakech-una-semana", "marrakech-travel-guide", "fes-medina-guide"],
 external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="excursion-2-dias-fez-desierto-merzouga",
+lang="es",
+title="Excursión de 2 días de Fez al desierto de Merzouga: ruta, horarios y qué esperar",
+seo_title="Excursión de 2 días de Fez al desierto de Merzouga",
+desc="Cómo es una escapada de dos días desde Fez a las dunas del Erg Chebbi: ruta por Ifrane, Azrou y Midelt, noche en campamento, qué suele incluir y para quién merece la pena.",
+category="Itineraries", category_url="/travel-guides/",
+image="sahara-camel-caravan-dunes",
+published="2026-12-29", updated=None,
+destinations=[],
+intro="Fez es la gran ciudad imperial más cercana al Erg Chebbi, y eso permite algo que desde Marrakech no es realista: ir al desierto, dormir entre las dunas y volver en solo dos días. Esta guía explica cómo se organiza esa escapada corta, qué se ve por el camino, cómo se reparte el tiempo y qué conviene saber antes de reservarla.",
+key_answer="<p><strong>En resumen:</strong> una excursión de dos días desde Fez recorre unos 470 km hasta Merzouga pasando por Ifrane, los cedros de Azrou, Midelt y el valle del Ziz. Se llega a las dunas por la tarde, se va en dromedario hasta un campamento del Erg Chebbi, se cena y se duerme allí, y al día siguiente, tras el amanecer, se regresa a Fez. Es intensa en horas de carretera, pero es la forma más rápida de pasar una noche en el Sahara desde el norte de Marruecos.</p>",
+body="""
+<h2 id="por-que-desde-fez">Por qué Fez es buen punto de partida</h2>
+<p>Desde Fez no hace falta cruzar el puerto del Tizi n'Tichka ni pasar una noche intermedia en el camino: la carretera atraviesa el Atlas Medio y el Alto Atlas oriental y llega al Tafilalet en una sola jornada. Por eso la versión de dos días encaja bien en viajes centrados en el norte (Fez, Mequinez, Chefchaouen). Si vas a pasar unos días en la ciudad antes de salir, nuestra <a href="/articles/fes-medina-guide/">guía de la medina de Fez</a> (en inglés) te ayudará a organizarlos.</p>
+
+<h2 id="ruta">La ruta, tramo a tramo</h2>
+<div class="table-wrap"><table>
+<caption>Tramos habituales entre Fez y Merzouga (distancias aproximadas)</caption>
+<thead><tr><th scope="col">Tramo</th><th scope="col">Distancia aprox.</th><th scope="col">Lo esencial</th></tr></thead>
+<tbody>
+<tr><td>Fez → Ifrane</td><td>65 km</td><td>Subida al Atlas Medio, ciudad de estilo alpino</td></tr>
+<tr><td>Ifrane → Azrou</td><td>17 km</td><td>Bosque de cedros y macacos de Berbería</td></tr>
+<tr><td>Azrou → Midelt</td><td>125 km</td><td>Meseta alta y parada para comer</td></tr>
+<tr><td>Midelt → Errachidia</td><td>140 km</td><td>Paso del Alto Atlas y gargantas del Ziz</td></tr>
+<tr><td>Errachidia → Erfoud</td><td>75 km</td><td>Palmeral del valle del Ziz</td></tr>
+<tr><td>Erfoud → Merzouga</td><td>55 km</td><td>Llegada al Erg Chebbi</td></tr>
+</tbody></table></div>
+<p>Las cifras son orientativas y dependen de la ruta exacta; en total son unos 470–480 km.</p>
+
+<h2 id="dia-1">Día 1: del Atlas Medio a las dunas</h2>
+<ul>
+<li><strong>Mañana:</strong> recogida en Fez y subida a Ifrane. Después, el bosque de cedros cerca de Azrou, donde es habitual ver macacos de Berbería, una especie en peligro que no debe alimentarse.</li>
+<li><strong>Mediodía:</strong> almuerzo en Midelt, al pie del Alto Atlas. El almuerzo no suele estar incluido.</li>
+<li><strong>Tarde:</strong> paso del Alto Atlas, miradores del valle del Ziz y Erfoud.</li>
+<li><strong>Atardecer:</strong> paseo en dromedario de alrededor de hora y media hasta el campamento.</li>
+<li><strong>Noche:</strong> cena en el campamento y cielo estrellado si está despejado.</li>
+</ul>
+
+<h2 id="dia-2">Día 2: amanecer en el Erg Chebbi y regreso</h2>
+<p>El segundo día empieza antes del sol para verlo salir desde una duna. Después se vuelve en dromedario a Merzouga, se desayuna y se inicia el regreso a Fez por el mismo eje (Erfoud, Ziz, Midelt), con llegada al final de la tarde o ya de noche. Para entender mejor el entorno de las dunas, consulta nuestra guía (en inglés) sobre <a href="/articles/sahara-desert-morocco-guide/">el desierto del Sahara en Marruecos</a>.</p>
+
+<h2 id="que-incluye">Qué suele incluir</h2>
+<p>En las escapadas privadas de este tipo lo habitual es que se incluyan el transporte con conductor, la recogida en el alojamiento, el paseo en dromedario, la noche en el campamento y la cena y el desayuno. Suelen pagarse aparte el almuerzo, las bebidas, las entradas y las propinas.</p>
+<div class="callout"><strong>Conviene saber</strong><p>Antes de reservar, confirma a qué hora te recogen, si la carpa es privada y tiene baño, y qué ocurre con la maleta durante la noche en el desierto (normalmente se queda en el vehículo).</p></div>
+
+<h2 id="para-quien">¿Para quién merece la pena?</h2>
+<ul>
+<li><strong>Sí, si:</strong> tienes poco tiempo, tu viaje gira en torno a Fez o el norte, o solo quieres una primera noche en el desierto.</li>
+<li><strong>Mejor alargar, si:</strong> te mareas en carretera, viajas con niños muy pequeños o quieres ver Rissani, Khamlia o las gargantas del Todra con calma.</li>
+<li><strong>Otra opción:</strong> si tu vuelo sale de Marrakech, una ruta de tres días de Fez a Marrakech por el desierto evita repetir carretera. Lo explicamos en nuestra guía de la <a href="/articles/planificar-ruta-tanger-desierto-marrakech-una-semana/">ruta de Tánger a Marrakech por el Sahara</a>.</li>
+</ul>
+
+<h2 id="que-llevar">Qué llevar</h2>
+<ul>
+<li>Una mochila pequeña para la noche.</li>
+<li>Ropa de abrigo: las noches del desierto son frías, sobre todo de noviembre a febrero.</li>
+<li>Pañuelo o turbante, gafas de sol y protector solar.</li>
+<li>Efectivo para el almuerzo y pequeñas compras.</li>
+<li>Batería externa, porque en el campamento la electricidad puede ser limitada.</li>
+</ul>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Cuántas horas de carretera son?</summary><p>Con paradas, la ida ocupa la mayor parte del primer día y la vuelta buena parte del segundo. Es el principal inconveniente del formato corto.</p></details>
+<details><summary>¿Se puede terminar en Marrakech?</summary><p>Sí, pero entonces el viaje necesita al menos tres días, porque la ruta hacia Marrakech pasa por el Todra, el Dades y Ouarzazate.</p></details>
+<details><summary>¿Cuál es la mejor época?</summary><p>Primavera y otoño. En invierno los días son soleados pero las noches frías; en verano conviene evitar las horas centrales.</p></details>
+<details><summary>¿Es adecuada para niños?</summary><p>Sí, si toleran bien los trayectos largos. Un viaje privado permite hacer más paradas.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Cómo elegir tu escapada?</h2>
+<p>Compara itinerarios concretos y fíjate en la hora de salida, el tipo de campamento y lo que está incluido. Como referencia, el <a href="https://viajerosamarrakech.com/project/tour-de-2-dias-al-desierto-de-merzouga-desde-fez/">tour de 2 días desde Fez a Merzouga</a> de Viajeros a Marrakech publica la ruta completa, con guía de habla hispana o inglesa, noche en carpa privada, cena y desayuno, y regreso a Fez al día siguiente.</p>
+""",
+related=["sahara-desert-morocco-guide", "fes-medina-guide", "circuito-10-dias-marruecos-desde-marrakech"],
+external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
+),
 ]
