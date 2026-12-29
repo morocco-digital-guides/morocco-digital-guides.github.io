@@ -34,7 +34,7 @@ TAGLINE = "Explore Morocco. Discover More."
 CONTACT_EMAIL = "YOUR-EMAIL@example.com"  # replace with the address you want readers to use
 BUILD_DATE = "2026-12-28"
 LOCALE = "en_GB"
-LOCALES = {"en": "en_GB", "fr": "fr_FR"}
+LOCALES = {"en": "en_GB", "fr": "fr_FR", "es": "es_ES"}
 FR_MONTHS = ["janvier", "f\u00e9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\u00fbt", "septembre", "octobre", "novembre", "d\u00e9cembre"]
 # Interface labels for articles written in French (lang="fr"); English pages are unchanged.
 FR_LABELS = [
@@ -51,6 +51,25 @@ FR_LABELS = [
     ('Our guides are researched and edited according to our <a href="/editorial-policy/">editorial policy</a>. Spotted something out of date? <a href="/contact/">Tell us</a>.', 'Nos guides sont r\u00e9dig\u00e9s et v\u00e9rifi\u00e9s selon notre <a href="/editorial-policy/">charte \u00e9ditoriale</a>. Une information n\u2019est plus \u00e0 jour ? <a href="/contact/">\u00c9crivez-nous</a>.'),
     ('<span class="kicker">Keep reading</span><h2 id="related-h">Related articles</h2></div><a class="text-link" href="/blog/">All articles</a>', '<span class="kicker">\u00c0 lire aussi</span><h2 id="related-h">Articles li\u00e9s</h2></div><a class="text-link" href="/blog/">Tous les articles</a>'),
 ]
+
+ES_MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+# Interface labels for articles written in Spanish (lang="es").
+ES_LABELS = [
+    ('aria-label="Share this article"', 'aria-label="Compartir este art\u00edculo"'),
+    ('<span class="share-label">Share</span>', '<span class="share-label">Compartir</span>'),
+    ('<span>Copy link</span>', '<span>Copiar enlace</span>'),
+    ('<h2 id="sources-h">Further reading</h2>', '<h2 id="sources-h">Para saber m\u00e1s</h2>'),
+    ('Practical details such as opening hours, prices and entry rules change; please confirm them with official sources before you travel.', 'La informaci\u00f3n pr\u00e1ctica (horarios, precios, condiciones) puede cambiar; confirma los datos con fuentes oficiales antes de viajar.'),
+    ('<span>By <strong>', '<span>Por <strong>'),
+    ('<span>Published <time', '<span>Publicado el <time'),
+    ('<span>Updated <time', '<span>Actualizado el <time'),
+    (' min read</span>', ' min de lectura</span>'),
+    ('<h2 id="toc-h">In this guide</h2>', '<h2 id="toc-h">En esta gu\u00eda</h2>'),
+    ('Our guides are researched and edited according to our <a href="/editorial-policy/">editorial policy</a>. Spotted something out of date? <a href="/contact/">Tell us</a>.', 'Nuestras gu\u00edas se documentan y revisan seg\u00fan nuestra <a href="/editorial-policy/">pol\u00edtica editorial</a>. \u00bfHas visto algo desactualizado? <a href="/contact/">Escr\u00edbenos</a>.'),
+    ('<span class="kicker">Keep reading</span><h2 id="related-h">Related articles</h2></div><a class="text-link" href="/blog/">All articles</a>', '<span class="kicker">Sigue leyendo</span><h2 id="related-h">Art\u00edculos relacionados</h2></div><a class="text-link" href="/blog/">Todos los art\u00edculos</a>'),
+]
+LABELS = {"fr": FR_LABELS, "es": ES_LABELS}
+MONTHS = {"fr": FR_MONTHS, "es": ES_MONTHS}
 
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
@@ -74,6 +93,8 @@ esc = html.escape
 # ---------------------------------------------------------------- helpers
 def fmt_date(iso, lang="en"):
     d = dt.date.fromisoformat(iso)
+    if lang == "es":
+        return f"{d.day} de {ES_MONTHS[d.month - 1]} de {d.year}"
     if lang == "fr":
         return f"{d.day} {FR_MONTHS[d.month - 1]} {d.year}"
     return d.strftime("%-d %B %Y")
@@ -442,12 +463,12 @@ def build_article(a):
 </div>
 </section>"""
     lang = a.get("lang", "en")
-    if lang == "fr":
-        for en, fr in FR_LABELS:
+    if lang in LABELS:
+        for en, tr in LABELS[lang]:
             assert en in main or en.startswith("<span>Updated"), en
-            main = main.replace(en, fr)
+            main = main.replace(en, tr)
         main = main.replace(f'<time datetime="{a["published"]}">{fmt_date(a["published"])}</time></span>',
-                            f'<time datetime="{a["published"]}">{fmt_date(a["published"], "fr")}</time></span>', 1)
+                            f'<time datetime="{a["published"]}">{fmt_date(a["published"], lang)}</time></span>', 1)
     ld = [{
         "@context": "https://schema.org",
         "@type": "BlogPosting",
