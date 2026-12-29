@@ -52,6 +52,7 @@ build.main()
 # 3. Tidy the generated HTML.
 OG = build.SITE_URL + "/assets/icons/og-default.png"
 RULES = [
+    (r'(<meta name="viewport" content="width=device-width, initial-scale=1">)', r'\1' + '\n<meta name="google-site-verification" content="oKsdpQI5nXWamnJEe_dC8rkeeZVOVBX2BN9xaoIREk0">'),
     (r'<a class="card-media"[^>]*></a>', ""),
     (r'<div class="hero-media"></div>', ""),
     (r'<p class="hero-credit"></p>', ""),
