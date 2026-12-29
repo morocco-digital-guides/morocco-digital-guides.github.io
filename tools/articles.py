@@ -691,4 +691,71 @@ body="""
 related=["traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food", "how-to-plan-a-trip-to-morocco"],
 external=("Visit Morocco (Office national marocain du tourisme) : Tanger", "https://visitmorocco.com/tangier"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="planificar-ruta-tanger-desierto-marrakech-una-semana",
+lang="es",
+title="De Tánger a Marrakech por el Sahara: cómo planificar la ruta en una semana",
+seo_title="Ruta de Tánger a Marrakech por el desierto en 7 días",
+desc="Cómo organizar un viaje de una semana de Tánger a Marrakech pasando por Chefchaouen, Fez y Merzouga: transporte, etapas, alojamiento, presupuesto y preguntas frecuentes.",
+category="Itineraries", category_url="/travel-guides/",
+image="merzouga-camel-caravan-sunset",
+published="2026-12-29", updated=None,
+destinations=[],
+intro="Para quien llega a Marruecos desde España, Tánger es la puerta de entrada más natural, y Marrakech el final perfecto antes de volar de regreso. Entre ambas ciudades, dando un rodeo por el Sahara, cabe uno de los viajes más completos que se pueden hacer en el país. Esta guía explica cómo organizarlo en siete días: qué etapas tienen sentido, cómo desplazarse y qué conviene decidir antes de salir.",
+key_answer="<p><strong>En resumen:</strong> en una semana se puede ir de Tánger a Marrakech pasando por Chefchaouen, Fez, el Atlas Medio, las dunas de Merzouga, las gargantas del Dades y Ait Ben Haddou. Las distancias son largas, así que la mayoría de viajeros elige un circuito con conductor en lugar de conducir por su cuenta. Lo esencial es reservar con antelación el campamento del desierto y prever efectivo para almuerzos, entradas y propinas.</p>",
+body="""
+<h2 id="por-que-tanger">Por qué empezar en Tánger y terminar en Marrakech</h2>
+<p>Empezar en el norte permite recorrer el país en una sola dirección, sin volver sobre los propios pasos. Tánger se alcanza en ferry desde Tarifa o Algeciras, o en avión, y Marrakech tiene conexiones aéreas con numerosas ciudades europeas. Además, el viaje gana en coherencia: primero el Rif y las ciudades históricas, después la montaña y el desierto, y al final el bullicio de la ciudad roja.</p>
+
+<h2 id="etapas">Las etapas de la ruta</h2>
+<div class="table-wrap"><table>
+<caption>Reparto habitual de una semana entre Tánger y Marrakech</caption>
+<thead><tr><th scope="col">Día</th><th scope="col">Recorrido</th><th scope="col">Imprescindibles</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Tánger – Tetuán – Chefchaouen</td><td>Montañas del Rif, medina azul</td></tr>
+<tr><td>2</td><td>Chefchaouen – Fez</td><td>Plaza Uta el Hammam, manantial de Ras el Maa</td></tr>
+<tr><td>3</td><td>Fez</td><td>Bab Boujloud, medersas, curtidurías</td></tr>
+<tr><td>4</td><td>Fez – Ifrane – Azrou – Midelt – Merzouga</td><td>Cedros del Atlas, camellos y noche en las dunas</td></tr>
+<tr><td>5</td><td>Merzouga – Rissani – Tinghir – Dades</td><td>Amanecer en el Erg Chebbi, gargantas</td></tr>
+<tr><td>6</td><td>Dades – Ait Ben Haddou – Marrakech</td><td>Ksar de adobe, paso del Tizi n'Tichka</td></tr>
+<tr><td>7</td><td>Marrakech</td><td>Jemaa el-Fna, Koutoubia, palacios y jardines</td></tr>
+</tbody></table></div>
+<p>Para profundizar en cada etapa, consulta nuestras guías (en inglés) de <a href="/destinations/chefchaouen/">Chefchaouen</a>, de <a href="/articles/fes-medina-guide/">la medina de Fez</a> y del <a href="/articles/sahara-desert-morocco-guide/">desierto del Sahara</a>.</p>
+
+<h2 id="transporte">Cómo desplazarse</h2>
+<h3>Coche de alquiler</h3>
+<p>Ofrece libertad total, pero implica conducir muchas horas por carreteras de montaña, orientarse en las entradas de las medinas y reservar cada alojamiento, incluido el campamento de Merzouga, que normalmente exige dejar el coche y continuar en camello o 4x4.</p>
+<h3>Transporte público</h3>
+<p>El tren conecta Tánger con Fez y con Marrakech, y los autobuses de línea llegan a Merzouga, pero las combinaciones son lentas y no permiten parar en lugares como Ifrane, Azrou o Ait Ben Haddou. Es una opción para viajeros con más tiempo.</p>
+<h3>Circuito privado con conductor</h3>
+<p>Es la fórmula más habitual para esta ruta en una semana: un vehículo para el grupo, un conductor que conoce las paradas y los alojamientos reservados de antemano. Muchas agencias ofrecen <a href="https://viajerosamarrakech.com/project/tour-de-7-dias-desde-tanger-al-desierto-pasando-por-marrakech/">tours desde Tánger</a> con este esquema; conviene comparar qué incluye cada propuesta y si los guías hablan español.</p>
+
+<h2 id="alojamiento">Dónde dormir</h2>
+<p>En Chefchaouen, Fez y Marrakech lo más agradable es alojarse en un riad, una casa tradicional con patio interior. En el valle del Dades predominan los hoteles. En Merzouga se duerme en un campamento entre las dunas: pregunta si las carpas son privadas y si tienen baño.</p>
+
+<h2 id="presupuesto">Qué incluir en el presupuesto</h2>
+<ul>
+<li><strong>Normalmente incluido en un circuito:</strong> transporte, alojamiento con desayuno y cena, paseo en camello y noche en el desierto.</li>
+<li><strong>Normalmente aparte:</strong> almuerzos, bebidas, entradas a monumentos, propinas y compras.</li>
+</ul>
+<div class="callout"><strong>Conviene saber</strong><p>Lleva dirhams en efectivo y billetes pequeños: en las zonas rurales los cajeros escasean y las propinas se dan en metálico.</p></div>
+
+<h2 id="cuando">Cuándo viajar</h2>
+<p>La primavera y el otoño ofrecen el mejor equilibrio. En verano el calor del sur es intenso durante el día; en invierno las noches en el desierto son frías y puede nevar en el Alto Atlas. Para más detalles, lee nuestra guía (en inglés) sobre <a href="/articles/how-to-plan-a-trip-to-morocco/#when-to-go">la mejor época para viajar a Marruecos</a>.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Siete días son suficientes para ir de Tánger a Marrakech por el desierto?</summary><p>Sí, si se acepta que algunas jornadas, sobre todo la que va de Fez a Merzouga, tienen bastantes horas de carretera. Con más días, las etapas se acortan y se pueden añadir Mequinez, Volubilis o una segunda noche en el desierto.</p></details>
+<details><summary>¿Es mejor ir por libre o con un circuito?</summary><p>Por libre es posible, pero exige conducir mucho y organizar cada etapa. Un circuito con conductor simplifica la logística y permite aprovechar las paradas del camino.</p></details>
+<details><summary>¿Hace falta reservar el campamento del desierto con antelación?</summary><p>Es recomendable, especialmente en Semana Santa, puentes y fin de año, cuando la demanda es alta.</p></details>
+<details><summary>¿Se puede hacer la ruta en sentido contrario?</summary><p>Sí. Empezar en Marrakech y terminar en Tánger funciona igual de bien si el vuelo o el ferry de regreso salen del norte.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Por dónde empezar a organizar el viaje?</h2>
+<p>Decide primero cómo vas a desplazarte, porque de eso depende todo lo demás. Si prefieres no conducir, revisa un itinerario detallado antes de reservar: el <a href="https://viajerosamarrakech.com/project/tour-de-7-dias-desde-tanger-al-desierto-pasando-por-marrakech/">tour de 7 días desde Tánger</a> de Viajeros a Marrakech, por ejemplo, publica el recorrido día por día y la lista de servicios incluidos, lo que facilita comparar propuestas. Después, reserva el campamento, prepara la maleta por capas y deja espacio para los zocos.</p>
+""",
+related=["sahara-desert-morocco-guide", "fes-medina-guide", "how-to-plan-a-trip-to-morocco"],
+external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
+),
 ]
