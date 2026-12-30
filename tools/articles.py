@@ -1018,4 +1018,173 @@ body="""
 related=["que-ver-alrededor-de-merzouga-rissani-khamlia", "circuito-10-dias-marruecos-desde-marrakech", "sahara-desert-morocco-guide"],
 external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="decor-mariage-nord-maroc-scenographie",
+lang="fr",
+title="Décor de mariage dans le Nord du Maroc : comment se construit une scénographie",
+seo_title="Décor de mariage au Maroc : guide de la scénographie",
+desc="Scène, fleurs, lumière, tables : comment se conçoit le décor d'un mariage à Tanger et dans le Nord du Maroc, selon le lieu, la saison et les différentes soirées de la fête.",
+category="Culture", category_url="/culture/",
+image="marrakech-riad-courtyard-pool",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="Dans un mariage marocain, le décor ne se limite pas à quelques bouquets sur les tables. Il donne le ton de la soirée, met en valeur les entrées de la mariée et sert de cadre à des centaines de photos. Ce guide explique comment se construit une scénographie de réception dans le Nord du Maroc, de la salle vide jusqu'à l'arrivée des invités.",
+key_answer="<p><strong>En bref :</strong> une scénographie de mariage part du lieu, pas d'un catalogue. On définit d'abord le plan (scène, tables, piste, circulation), puis une palette de deux ou trois couleurs, avant de travailler quatre piliers : la scène et le salon des mariés, les fleurs, la lumière et le dressage des tables. Dans le Nord, le vent, l'humidité du soir et la haute saison d'été pèsent sur les choix ; réservez le décorateur dès que la date et le lieu sont fixés.</p>",
+body="""
+<h2 id="scenographie">Ce que recouvre la scénographie d'un mariage</h2>
+<p>Le mot peut sembler technique, mais l'idée est simple : organiser un espace pour qu'il raconte une ambiance. Pour un mariage, la scénographie englobe la disposition des tables et de la scène, les volumes (drapés, ciel de salle, arches), la lumière, les fleurs et le parcours des invités, de l'entrée jusqu'à leur place. Un décor réussi est cohérent : chaque élément répond aux autres au lieu de s'additionner.</p>
+<p>Dans un mariage marocain, cette cohérence compte d'autant plus que la soirée est longue et rythmée par plusieurs entrées de la mariée. Pour situer le décor dans l'ensemble de la préparation, notre guide de <a href="/articles/organisation-mariage-tanger-wedding-planning/">l'organisation d'un mariage à Tanger</a> reprend le calendrier complet.</p>
+
+<h2 id="partir-du-lieu">Partir du lieu de réception</h2>
+<p>Le lieu décide d'une grande partie du décor avant même le choix des couleurs. Les trois grands types de lieux du Nord n'appellent pas les mêmes réponses.</p>
+<table>
+<thead><tr><th>Lieu</th><th>Atouts</th><th>Contraintes</th><th>Priorité du décor</th></tr></thead>
+<tbody>
+<tr><td>Salle d'hôtel ou salle des fêtes</td><td>Couvert, climatisé, mobilier fourni</td><td>Espaces souvent neutres, plafonds très hauts ou très bas</td><td>Habiller les volumes et remplacer l'éclairage d'origine</td></tr>
+<tr><td>Villa ou riad</td><td>Architecture et charme existants</td><td>Capacité limitée, logistique à prévoir, règles de voisinage</td><td>Mettre en valeur l'existant, créer plusieurs ambiances</td></tr>
+<tr><td>Jardin ou terrasse</td><td>Lumière naturelle, végétation, vue</td><td>Vent, humidité, sol, météo</td><td>Stabilité des éléments, éclairage du soir, plan B</td></tr>
+</tbody>
+</table>
+<p>Quel que soit le lieu, visitez-le à l'heure prévue de la réception avec le décorateur : c'est le moment de repérer la lumière, les prises électriques, les accès pour le matériel et les horaires d'installation autorisés.</p>
+
+<h2 id="plan">Le plan d'implantation, avant les fleurs</h2>
+<p>Le décor commence sur un plan. On place d'abord le point focal, presque toujours la scène avec le salon des mariés, puis les tables, la piste de danse, l'emplacement de l'orchestre et les coulisses où la mariée change de tenue. Trois parcours doivent rester libres toute la soirée : celui des mariés (y compris pour une entrée en <em>amaria</em>), celui du service et celui des invités vers les sorties.</p>
+<p>Testez ensuite la vue depuis les tables les plus éloignées. Une estrade, un éclairage dédié ou un léger réagencement suffit souvent à rendre la scène visible de partout.</p>
+
+<h2 id="quatre-piliers">Les quatre piliers du décor</h2>
+<h3>La scène et le salon des mariés</h3>
+<p>C'est l'élément le plus photographié. Il comprend l'assise (canapé, fauteuils, banquette), le fond de scène (mur floral, drapés, panneau sculpté, structure lumineuse) et souvent une estrade. Comme la mariée change plusieurs fois de tenue, un fond trop marqué peut jurer avec certaines d'entre elles ; un décor plus neutre, enrichi par la lumière et les fleurs, s'adapte mieux.</p>
+<h3>Les fleurs</h3>
+<p>Naturelles, artificielles ou un mélange des deux : beaucoup de décors utilisent des fleurs artificielles de qualité pour les grandes structures vues de loin et des fleurs fraîches pour ce qui se voit de près, comme les centres de table et la table d'honneur. En été, la chaleur abîme vite les compositions fraîches, d'où l'intérêt d'une installation au dernier moment.</p>
+<h3>La lumière</h3>
+<p>Elle est souvent prévue en dernier, alors que c'est elle qui décide de ce que verront les invités une fois la nuit tombée. On distingue l'éclairage d'ambiance, chaud et tamisé, la mise en lumière des points forts (scène, arche, gâteau) et les détails (bougies, lanternes, guirlandes). Pensez aux photos : une lumière chaude et suffisante sur les visages vaut mieux qu'un effet coloré spectaculaire.</p>
+<h3>Le dressage des tables</h3>
+<p>Les invités passent des heures à leur table : c'est là qu'ils regardent le décor de plus près. Une base neutre (blanc, ivoire, lin) et une seule couche « vedette » (nappe, vaisselle ou centre de table) donnent un résultat plus élégant qu'une accumulation. Coordonnez-vous avec le traiteur sur la vaisselle et l'espace nécessaire pour les plats ; notre article sur <a href="/articles/traiteur-tanger-mariage-reception/">le rôle du traiteur à Tanger</a> détaille ce point.</p>
+
+<h2 id="specificites-nord">Ce qui change dans le Nord du Maroc</h2>
+<ul>
+<li><strong>Le vent</strong> : en extérieur, surtout près du détroit, préférez des compositions basses et lestées, fixez les voilages et remplacez les bougies nues par des photophores ou des LED.</li>
+<li><strong>L'humidité du soir</strong> : elle peut affecter tissus, papeterie et éclairages en plein air.</li>
+<li><strong>La haute saison</strong> : en été, décorateurs et lieux sont très demandés ; il faut réserver tôt.</li>
+<li><strong>L'architecture</strong> : villas de la Vieille Montagne, jardins face à la mer, patios de médina offrent des fonds naturels qu'il vaut mieux sublimer que masquer.</li>
+</ul>
+
+<h2 id="plusieurs-soirees">Un décor par soirée : fiançailles, henné, mariage</h2>
+<p>Beaucoup de familles organisent plusieurs réceptions. Chacune mérite son propre décor plutôt qu'une copie réduite de la grande soirée.</p>
+<ul>
+<li><strong>Les fiançailles</strong> : un coin des fiancés, une table des présents et une entrée soignée suffisent souvent.</li>
+<li><strong>Le henné</strong> : une ambiance de salon, avec coussins, plateaux et lumière douce, sans oublier un éclairage net pour la <em>nqacha</em> qui dessine.</li>
+<li><strong>Le mariage</strong> : la vraie scénographie, avec scène, allée, tables et mise en lumière des entrées.</li>
+</ul>
+<p>Un fil conducteur (une couleur, une fleur, un motif) relie les trois soirées sans qu'elles se ressemblent.</p>
+
+<div class="callout"><strong>Conseil</strong><p>Gardez une dizaine d'images d'inspiration seulement et notez pour chacune ce qui vous plaît (couleur, lumière, forme). Le décorateur pourra transposer l'essentiel à votre lieu plutôt que copier une photo prise ailleurs.</p></div>
+
+<h2 id="calendrier">Le calendrier du décor</h2>
+<ul>
+<li><strong>Dès que la date et le lieu sont fixés</strong> : premiers contacts et vérification des disponibilités.</li>
+<li><strong>Plusieurs mois avant</strong> : inspirations, visite du lieu, première proposition d'ambiance et réservation.</li>
+<li><strong>Quelques mois avant</strong> : ajustements, coordination avec le traiteur et le lieu, décor des autres soirées.</li>
+<li><strong>Un mois avant</strong> : liste définitive des éléments, nombre de tables, horaires de montage et de démontage.</li>
+<li><strong>Le jour J</strong> : installation avant l'arrivée des invités, vérifiée par une personne de confiance.</li>
+</ul>
+
+<h2 id="questions">Les questions à poser au décorateur</h2>
+<ul>
+<li>Quels éléments sont inclus : scène, fleurs, lumière, tables, allée ?</li>
+<li>Quelles fleurs sont naturelles et lesquelles sont artificielles ?</li>
+<li>Peut-on voir des réalisations dans des lieux comparables au nôtre ?</li>
+<li>Combien de temps faut-il pour le montage et qui sera présent sur place ?</li>
+<li>Qu'est-ce qui est prévu en cas de météo défavorable pour une réception en extérieur ?</li>
+</ul>
+
+<h2 id="faq">FAQ : décor de mariage dans le Nord du Maroc</h2>
+<div class="faq">
+<details><summary>Quand faut-il réserver la décoration d'un mariage ?</summary><p>Dès que la date et le lieu sont connus. Pour un mariage d'été, les décorateurs les plus demandés ont souvent un agenda chargé plusieurs mois à l'avance.</p></details>
+<details><summary>Peut-on décorer un jardin exposé au vent ?</summary><p>Oui, à condition d'adapter le décor : compositions basses et lestées, structures fixées, éclairage protégé et solution de repli décidée à l'avance.</p></details>
+<details><summary>Faut-il un décor différent pour le henné ?</summary><p>C'est préférable. Le henné est souvent plus intime et se vit assis : une ambiance de salon convient mieux qu'une grande scène.</p></details>
+<details><summary>Louer ou acheter les éléments du décor ?</summary><p>Pour les grandes pièces utilisées une seule fois, la location est généralement plus simple et plus économique ; l'achat se justifie surtout pour les objets que vous souhaitez garder.</p></details>
+</div>
+
+<h2 id="pour-finir">Par quoi commencer pour votre décor ?</h2>
+<p>Commencez par trois choses : des photos de votre lieu à l'heure de la réception, deux ou trois couleurs, et une dizaine d'images qui vous ressemblent. Avec ces éléments, un professionnel peut déjà proposer une ambiance réaliste. Pour une réception à Tanger ou dans le Nord, Luxury Events by Fouad présente sa démarche de <a href="https://luxuryeventsbyfouad.com/decoration-scenographie/">décoration et scénographie à Tanger</a>, de l'inspiration jusqu'à l'installation sur place.</p>
+""",
+related=["organisation-mariage-tanger-wedding-planning", "traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food"],
+external=("Visit Morocco (Office national marocain du tourisme) : Tanger", "https://visitmorocco.com/tangier"),
+),
+# ---------------------------------------------------------------------------
+dict(
+slug="mariage-mixte-maroc-concilier-deux-cultures",
+lang="fr",
+title="Mariage mixte au Maroc : concilier deux cultures dans une même fête",
+seo_title="Mariage mixte au Maroc : organiser une fête entre deux cultures",
+desc="Traditions marocaines, invités venus d'Europe, langues, déroulé et démarches : comment organiser un mariage mixte au Maroc qui parle aux deux familles.",
+category="Culture", category_url="/culture/",
+image="moroccan-tea-ceremony-tafilalet",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="De plus en plus de couples qui se marient au Maroc réunissent deux cultures : un conjoint marocain et l'autre européen, deux familles qui ne parlent pas toujours la même langue, des invités qui découvrent pour la première fois un mariage marocain. Ce guide aborde ce que cela change concrètement dans l'organisation, et comment construire une fête où chacun se retrouve.",
+key_answer="<p><strong>En bref :</strong> pour réussir un mariage mixte au Maroc, réglez d'abord les démarches administratives auprès des autorités compétentes et des consulats concernés, plusieurs mois à l'avance. Ensuite, choisissez avec les deux familles les traditions à garder, prévoyez un déroulé expliqué aux invités étrangers, pensez à la langue (animation, livret, signalétique) et à la logistique des voyageurs. Un coordinateur unique facilite beaucoup les échanges entre familles et prestataires.</p>",
+body="""
+<h2 id="demarches">Commencer par les démarches, pas par la fête</h2>
+<p>C'est le point qui demande le plus d'anticipation. Les démarches pour un mariage mixte dépendent de la nationalité de chacun, du pays de résidence et du type de mariage envisagé. Elles peuvent impliquer plusieurs administrations et des documents à faire traduire ou légaliser. Renseignez-vous directement auprès des autorités marocaines compétentes et du consulat du pays concerné, et vérifiez la liste des pièces à fournir plusieurs mois avant la date envisagée. Ne vous fiez pas aux informations de seconde main : elles changent et varient selon les situations.</p>
+<p>Ce n'est qu'une fois ce cadre clarifié qu'il devient raisonnable de réserver un lieu et des prestataires.</p>
+
+<h2 id="traditions">Choisir ensemble les traditions à garder</h2>
+<p>Un mariage marocain comporte souvent plusieurs temps forts : fiançailles, hammam, soirée du henné, grande réception avec changements de tenue de la mariée, entrée en <em>amaria</em>, musique traditionnelle. Un mariage mixte peut tous les garder, en adapter certains ou en ajouter d'autres venus de l'autre culture.</p>
+<ul>
+<li><strong>Listez les incontournables de chaque famille</strong> : souvent un ou deux éléments comptent vraiment pour chacune.</li>
+<li><strong>Cherchez les ponts</strong> : une robe blanche peut trouver sa place parmi les tenues traditionnelles, un discours ou une première danse peuvent s'insérer entre deux entrées.</li>
+<li><strong>Évitez la juxtaposition</strong> : mieux vaut un déroulé cohérent qu'une succession de séquences qui ne se parlent pas.</li>
+</ul>
+<p>Pour mieux comprendre les usages et l'hospitalité marocaine, les proches qui découvrent le pays peuvent lire notre guide (en anglais) sur <a href="/articles/moroccan-culture-traditions-food/">la culture et les traditions du Maroc</a>.</p>
+
+<h2 id="deroule">Un déroulé pensé pour tous les invités</h2>
+<p>Pour des invités habitués à des mariages plus courts, une soirée marocaine peut surprendre : accueil prolongé, repas servi tard, absences de la mariée pendant les changements de tenue, fête qui se poursuit tard dans la nuit. Rien de tout cela n'est un problème si c'est expliqué.</p>
+<ul>
+<li>Envoyez avant le voyage un petit guide du déroulé : horaires approximatifs, moments forts, tenue conseillée.</li>
+<li>Prévoyez des temps de transition animés pendant les changements de tenue.</li>
+<li>Placez les invités étrangers près de proches bilingues qui pourront leur expliquer ce qui se passe.</li>
+</ul>
+
+<h2 id="langues">La question des langues</h2>
+<p>Darija, arabe, amazigh, français, espagnol, anglais : dans un mariage mixte, plusieurs langues se croisent. Quelques choix simples aident :</p>
+<ul>
+<li>Un animateur ou un maître de cérémonie capable de passer d'une langue à l'autre.</li>
+<li>Une signalétique et un plan de table bilingues.</li>
+<li>Des discours courts, éventuellement traduits ou résumés.</li>
+<li>Un livret ou une page en ligne expliquant les traditions de la soirée.</li>
+</ul>
+
+<h2 id="menu-musique">Menu et musique : deux terrains de rencontre</h2>
+<p>Le repas et la musique sont les moments où les deux cultures se rencontrent le plus facilement. Un menu traditionnel peut être complété par quelques plats plus familiers pour les invités étrangers ; notre article sur <a href="/articles/traiteur-tanger-mariage-reception/">le traiteur de mariage à Tanger</a> présente les formats possibles. Côté musique, alterner orchestre, troupe traditionnelle et DJ permet à chacun de trouver son moment sur la piste.</p>
+
+<h2 id="logistique">La logistique des invités qui voyagent</h2>
+<ul>
+<li>Annoncez la date très tôt : les billets pour l'été montent vite.</li>
+<li>Proposez une sélection d'hébergements proches du lieu et des transferts le soir de la fête.</li>
+<li>Désignez un référent pour accueillir les invités étrangers et répondre à leurs questions.</li>
+<li>Rappelez les informations pratiques : monnaie, météo, distances, tenue.</li>
+</ul>
+<p>Notre guide de <a href="/articles/organisation-mariage-tanger-wedding-planning/">l'organisation d'un mariage à Tanger</a> détaille aussi l'accueil des invités venus de loin.</p>
+
+<div class="callout"><strong>Conseil</strong><p>Organisez une rencontre entre les deux familles, en personne ou en visioconférence, avant de fixer le programme. Beaucoup de malentendus disparaissent quand chacun a pu expliquer ce qui compte pour lui.</p></div>
+
+<h2 id="coordination">Pourquoi un coordinateur unique aide</h2>
+<p>Dans un mariage mixte, les échanges se font souvent à distance, en plusieurs langues et avec deux familles aux habitudes différentes. Un interlocuteur unique, qu'il s'agisse d'un proche organisé ou d'un professionnel, centralise les décisions, traduit les attentes des uns et des autres auprès des prestataires et tient le déroulé le jour J.</p>
+
+<h2 id="faq">FAQ : mariage mixte au Maroc</h2>
+<div class="faq">
+<details><summary>Combien de temps à l'avance faut-il préparer un mariage mixte au Maroc ?</summary><p>Prévoyez large, surtout pour les démarches : renseignez-vous plusieurs mois avant la date auprès des autorités et des consulats concernés, puis réservez le lieu et les prestataires dès que le cadre est clair.</p></details>
+<details><summary>Peut-on combiner traditions marocaines et européennes dans la même soirée ?</summary><p>Oui. Beaucoup de couples intègrent par exemple une robe blanche, un discours ou une première danse à un déroulé marocain. L'essentiel est de construire un programme cohérent et expliqué aux invités.</p></details>
+<details><summary>Comment aider les invités étrangers à profiter de la fête ?</summary><p>Envoyez un petit guide du déroulé avant le voyage, prévoyez une signalétique bilingue et placez-les près de proches qui pourront leur expliquer les traditions.</p></details>
+</div>
+
+<h2 id="pour-finir">Comment faire de deux cultures une seule fête ?</h2>
+<p>En partant de ce qui compte pour chaque famille, en expliquant les traditions plutôt qu'en les imposant, et en préparant la logistique avec un temps d'avance. Pour structurer la préparation étape par étape (date, budget, lieu, prestataires), le guide de Luxury Events by Fouad sur l'<a href="https://luxuryeventsbyfouad.com/organiser-mariage-maroc/">organisation de mariage au Maroc</a> propose un calendrier mois par mois et aborde le cas des couples dont un conjoint vit à l'étranger.</p>
+""",
+related=["organisation-mariage-tanger-wedding-planning", "traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food"],
+external=("Visit Morocco (Office national marocain du tourisme)", "https://www.visitmorocco.com/fr"),
+),
 ]
