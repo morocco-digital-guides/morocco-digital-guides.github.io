@@ -901,4 +901,63 @@ body="""
 related=["sahara-desert-morocco-guide", "fes-medina-guide", "circuito-10-dias-marruecos-desde-marrakech"],
 external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="que-ver-alrededor-de-merzouga-rissani-khamlia",
+lang="es",
+title="Qué ver alrededor de Merzouga: Rissani, Khamlia, Dayet Srji y los fósiles de Erfoud",
+seo_title="Qué ver alrededor de Merzouga: Rissani, Khamlia y Erfoud",
+desc="Los lugares que rodean las dunas del Erg Chebbi: el zoco de Rissani, la música gnawa de Khamlia, el lago estacional Dayet Srji y los talleres de fósiles de Erfoud, con consejos para encajarlos en tu viaje.",
+category="Itineraries", category_url="/travel-guides/",
+image="moroccan-musicians-traditional-dress",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="La mayoría de viajeros llega a Merzouga con un objetivo claro: las dunas del Erg Chebbi. Pero alrededor del desierto hay pueblos, mercados y paisajes que explican mucho mejor la región del Tafilalet. Esta guía repasa los lugares más interesantes cerca de Merzouga y cómo encajarlos según los días que tengas.",
+key_answer="<p><strong>En resumen:</strong> cerca de Merzouga merecen la pena Khamlia (pueblo de música gnawa, a pocos kilómetros al sur), Rissani (zoco tradicional y cuna de la dinastía alauí, a unos 40 km), el lago estacional Dayet Srji (solo tiene agua tras lluvias abundantes) y Erfoud (talleres de fósiles y mármol negro). En una escapada de dos días suele dar tiempo, como mucho, a una parada breve en Erfoud; para el resto conviene una noche más.</p>",
+body="""
+<h2 id="khamlia">Khamlia: la música gnawa junto a las dunas</h2>
+<p>A pocos kilómetros al sur de Merzouga, Khamlia es un pueblo pequeño conocido por sus grupos de música gnawa, una tradición de raíces subsaharianas que la UNESCO inscribió en 2019 en su lista de Patrimonio Cultural Inmaterial. Las visitas suelen incluir un té y una actuación breve con guembri y qraqeb. Para conocer mejor la cultura marroquí, consulta nuestra guía (en inglés) sobre <a href="/articles/moroccan-culture-traditions-food/">cultura, tradiciones y gastronomía de Marruecos</a>.</p>
+
+<h2 id="rissani">Rissani: zoco y cuna de la dinastía alauí</h2>
+<p>Rissani fue heredera de Siyilmasa, una gran ciudad caravanera del comercio transahariano, y de esta región salió la dinastía alauí que reina hoy en Marruecos. Su zoco, especialmente animado los días de mercado, es uno de los más auténticos del sur. Cerca se encuentran el mausoleo de Mulay Ali Cherif y varios ksour de adobe.</p>
+
+<h2 id="dayet-srji">Dayet Srji: un lago que aparece y desaparece</h2>
+<p>Al oeste de las dunas, Dayet Srji es normalmente una llanura de barro seco. Tras inviernos o primaveras lluviosos se llena de agua y puede atraer aves acuáticas, a veces flamencos. Es un fenómeno irregular: conviene preguntar en Merzouga si tiene agua antes de desplazarse.</p>
+
+<h2 id="erfoud">Erfoud: fósiles y mármol negro</h2>
+<p>Erfoud es la última ciudad antes de las dunas para quien llega desde el norte. Es famosa por sus fósiles marinos (amonites, trilobites, ortoceras) y por la piedra oscura pulida con la que se fabrican mesas y lavabos. Si compras, pregunta si la pieza es auténtica o reconstruida.</p>
+
+<h2 id="tabla">Distancias y tiempo recomendado</h2>
+<div class="table-wrap"><table>
+<caption>Lugares cerca de Merzouga (distancias aproximadas)</caption>
+<thead><tr><th scope="col">Lugar</th><th scope="col">Distancia aprox. desde Merzouga</th><th scope="col">Tiempo recomendado</th></tr></thead>
+<tbody>
+<tr><td>Khamlia</td><td>7 km</td><td>1 hora</td></tr>
+<tr><td>Dayet Srji</td><td>Junto a las dunas, al oeste</td><td>1 hora (si tiene agua)</td></tr>
+<tr><td>Rissani</td><td>40 km</td><td>2–3 horas</td></tr>
+<tr><td>Erfoud</td><td>55 km</td><td>1–2 horas</td></tr>
+</tbody></table></div>
+
+<h2 id="como-encajarlo">Cómo encajarlo según tus días</h2>
+<ul>
+<li><strong>Dos días desde Fez:</strong> el primer día está dedicado a la carretera y se llega a Merzouga para el atardecer, así que lo realista es una parada breve en Erfoud. Explicamos la ruta en nuestra guía de la <a href="/articles/excursion-2-dias-fez-desierto-merzouga/">excursión de 2 días de Fez al desierto</a>.</li>
+<li><strong>Tres días o más:</strong> una noche extra permite recorrer Khamlia, Rissani y Dayet Srji con calma, por ejemplo en 4x4.</li>
+<li><strong>Circuitos largos:</strong> si vienes desde Marrakech o sigues hacia el sur, consulta nuestra guía (en inglés) sobre <a href="/articles/sahara-desert-morocco-guide/">el desierto del Sahara en Marruecos</a>.</li>
+</ul>
+
+<div class="callout"><strong>Conviene saber</strong><p>Pide permiso antes de fotografiar a las personas en los pueblos y mercados, y lleva efectivo en monedas pequeñas para compras y propinas.</p></div>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Se puede visitar Khamlia sin guía?</summary><p>Sí, está a pocos kilómetros de Merzouga, pero ir con un guía local facilita el contacto con los músicos y la visita.</p></details>
+<details><summary>¿Qué día hay mercado en Rissani?</summary><p>El zoco funciona varios días a la semana; pregunta en tu alojamiento los días de mercado más animados antes de ir.</p></details>
+<details><summary>¿Siempre hay flamencos en Dayet Srji?</summary><p>No. Depende de que el lago tenga agua, lo que solo ocurre tras lluvias abundantes, y de las migraciones.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Cuánto tiempo necesitas de verdad?</h2>
+<p>Si solo quieres las dunas, una noche basta; si quieres entender la región, suma un día. Para una escapada corta, el <a href="https://viajerosamarrakech.com/project/tour-de-2-dias-al-desierto-de-merzouga-desde-fez/">tour de 2 días desde Fez a Merzouga</a> de Viajeros a Marrakech recorre Ifrane, Azrou, Midelt y Erfoud antes de la noche en el Erg Chebbi; pregunta al reservar si es posible añadir alguna de estas paradas o una noche más.</p>
+""",
+related=["excursion-2-dias-fez-desierto-merzouga", "sahara-desert-morocco-guide", "moroccan-culture-traditions-food"],
+external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
+),
 ]
