@@ -1187,4 +1187,218 @@ body="""
 related=["organisation-mariage-tanger-wedding-planning", "traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food"],
 external=("Visit Morocco (Office national marocain du tourisme)", "https://www.visitmorocco.com/fr"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="traiteur-evenement-tanger-receptions-privees-professionnelles",
+lang="fr",
+title="Traiteur pour événement à Tanger : réceptions privées et professionnelles",
+seo_title="Traiteur pour événement à Tanger : guide pratique",
+desc="Anniversaire, fête de famille, séminaire, inauguration : comment choisir le format, préparer le menu et travailler avec un traiteur pour un événement à Tanger.",
+category="Culture", category_url="/culture/",
+image="moroccan-tea-mint-leaves",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="On associe souvent le traiteur au mariage, mais à Tanger, beaucoup d'autres occasions réunissent des dizaines, voire des centaines d'invités : fêtes de famille, réussites, anniversaires, séminaires, inaugurations, dîners d'entreprise. Ce guide explique comment préparer ce type d'événement avec un traiteur, du premier échange jusqu'au service.",
+key_answer="<p><strong>En bref :</strong> pour un événement à Tanger, commencez par fixer le format (dîner assis, buffet, cocktail ou pause café), le nombre d'invités et le lieu. Transmettez ensuite au traiteur un brief écrit avec la date, les horaires, les contraintes du lieu et les régimes particuliers. Demandez un devis détaillé qui précise les plats, les quantités, le personnel et le matériel, et confirmez le nombre définitif d'invités quelques jours avant.</p>",
+body="""
+<h2 id="occasions">Les occasions les plus courantes</h2>
+<ul>
+<li><strong>Les fêtes de famille</strong> : naissance, réussite scolaire, anniversaire, retour d'un proche, fête religieuse.</li>
+<li><strong>Les réceptions privées</strong> : dîner entre amis, fiançailles intimes, soirée du henné à la maison.</li>
+<li><strong>Les événements professionnels</strong> : séminaires, formations, inaugurations, lancements de produit, dîners d'entreprise.</li>
+</ul>
+<p>Pour un mariage, le déroulé et les attentes sont différents ; notre article sur <a href="/articles/traiteur-tanger-mariage-reception/">le traiteur de mariage à Tanger</a> détaille ce cas particulier.</p>
+
+<h2 id="formats">Choisir le bon format</h2>
+<table>
+<thead><tr><th>Format</th><th>Ambiance</th><th>Idéal pour</th><th>Point d'attention</th></tr></thead>
+<tbody>
+<tr><td>Dîner assis</td><td>Formel, confortable</td><td>Fête de famille, dîner d'affaires</td><td>Personnel de service suffisant</td></tr>
+<tr><td>Buffet</td><td>Convivial, varié</td><td>Séminaire, grande fête de famille</td><td>Nombre de stations pour éviter les files</td></tr>
+<tr><td>Cocktail</td><td>Debout, animé</td><td>Inauguration, lancement, soirée entre amis</td><td>Quantités suffisantes si aucun repas ne suit</td></tr>
+<tr><td>Pause café</td><td>Rapide</td><td>Formation, conférence</td><td>Service très rapide, horaires stricts</td></tr>
+</tbody>
+</table>
+
+<h2 id="brief">Préparer un brief clair</h2>
+<p>Un traiteur ne peut proposer un devis juste qu'avec des informations précises. Préparez :</p>
+<ul>
+<li>la date, les horaires et le lieu (domicile, salle, hôtel, locaux d'entreprise, jardin) ;</li>
+<li>le nombre approximatif d'invités, enfants compris, et sa marge de variation ;</li>
+<li>le format souhaité et les plats incontournables ;</li>
+<li>les régimes particuliers : végétarien, allergies, sans gluten, sucre limité ;</li>
+<li>ce que le lieu fournit déjà : cuisine, vaisselle, tables, nappage.</li>
+</ul>
+
+<h2 id="menu">Composer le menu</h2>
+<p>La cuisine marocaine se prête à tous les formats : grands plats à partager pour un dîner familial (tajines, méchoui, couscous), pièces en format bouchée pour un cocktail (mini pastillas, briouates, brochettes), plateaux de pâtisseries avec le thé à la menthe. Pour un public international, un mélange de plats marocains et internationaux permet à chacun de trouver son bonheur. Les invités qui découvrent le pays apprécieront aussi quelques explications ; notre guide (en anglais) sur <a href="/articles/moroccan-culture-traditions-food/">la culture et la cuisine marocaines</a> peut les y aider.</p>
+
+<h2 id="lieu">Les contraintes du lieu</h2>
+<ul>
+<li><strong>À domicile</strong> : vérifiez la place en cuisine, l'espace pour dresser et le stockage.</li>
+<li><strong>Dans une salle ou un hôtel</strong> : le traiteur est-il libre ou imposé ? Des frais de cuisine s'appliquent-ils ?</li>
+<li><strong>Dans des locaux d'entreprise</strong> : accès, horaires, ascenseurs, sécurité.</li>
+<li><strong>En extérieur</strong> : vent, chaleur, solution de repli en cas de pluie.</li>
+</ul>
+
+<div class="callout"><strong>Conseil</strong><p>Pour un événement professionnel, transmettez au traiteur le programme minute par minute. Une pause café qui démarre dix minutes trop tard décale toute une journée de conférence.</p></div>
+
+<h2 id="devis">Lire et comparer les devis</h2>
+<ul>
+<li>Liste détaillée des plats et des quantités par personne.</li>
+<li>Nombre de serveurs et horaires de présence.</li>
+<li>Matériel inclus : vaisselle, nappage, tables hautes, plats de présentation.</li>
+<li>Installation, service, débarrassage et rangement.</li>
+<li>Conditions de réservation, d'acompte et de modification du nombre d'invités.</li>
+</ul>
+
+<h2 id="jour-j">Le jour de l'événement</h2>
+<p>Désignez une personne de contact pour accueillir l'équipe du traiteur, confirmer les horaires et régler les imprévus. Les hôtes peuvent ainsi se consacrer à leurs invités.</p>
+
+<h2 id="faq">FAQ : traiteur pour événement à Tanger</h2>
+<div class="faq">
+<details><summary>Combien de temps à l'avance faut-il réserver un traiteur ?</summary><p>Dès que la date et le lieu sont connus. Les périodes chargées, notamment l'été, se remplissent vite ; pour un événement professionnel, prévoyez aussi le temps de validation interne du devis.</p></details>
+<details><summary>Un traiteur peut-il intervenir à domicile ?</summary><p>Oui, à condition de vérifier ensemble l'espace en cuisine, le stockage et l'organisation du service.</p></details>
+<details><summary>Peut-on combiner cuisine marocaine et internationale ?</summary><p>Oui, c'est fréquent, en particulier pour les événements qui accueillent des invités étrangers.</p></details>
+</div>
+
+<h2 id="pour-finir">Par où commencer ?</h2>
+<p>Notez la date, le lieu, le nombre d'invités et le format souhaité, puis contactez un ou deux traiteurs avec ces informations. Luxury Events by Fouad propose par exemple un <a href="https://luxuryeventsbyfouad.com/service-traiteur/">service traiteur à Tanger</a> pour les mariages, fiançailles, henné, réceptions privées et événements professionnels, avec un menu composé selon l'événement et les invités.</p>
+""",
+related=["traiteur-tanger-mariage-reception", "organisation-mariage-tanger-wedding-planning", "moroccan-culture-traditions-food"],
+external=("Visit Morocco (Office national marocain du tourisme) : Tanger", "https://visitmorocco.com/tangier"),
+),
+# ---------------------------------------------------------------------------
+dict(
+slug="mariage-bord-de-mer-nord-maroc-choisir-lieu",
+lang="fr",
+title="Mariage en bord de mer dans le Nord du Maroc : bien choisir un lieu face à la mer",
+seo_title="Mariage en bord de mer au Maroc : choisir son lieu",
+desc="Villa avec vue, terrasse, jardin sur la côte : atouts, contraintes et questions à poser pour un mariage face à la mer à Tanger et dans le Nord du Maroc.",
+category="Culture", category_url="/culture/",
+image="ouarzazate-riad-pool-courtyard",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="Entre l'Atlantique et la Méditerranée, le Nord du Maroc offre des cadres spectaculaires pour un mariage face à la mer : villas sur les hauteurs de Tanger, terrasses ouvertes sur le détroit, jardins près des plages. Ce guide aide à évaluer un lieu en bord de mer et à anticiper ses contraintes, pour que la vue reste un atout jusqu'au bout de la soirée.",
+key_answer="<p><strong>En bref :</strong> un lieu face à la mer offre un décor naturel exceptionnel, mais il expose au vent, à l'humidité et à la fraîcheur du soir. Visitez-le à l'heure de la réception, vérifiez l'existence d'un espace couvert de repli, la capacité réelle, l'accès et le parking, et prévoyez un décor stable et un éclairage adapté. Réservez tôt : les lieux avec vue sont très demandés en été.</p>",
+body="""
+<h2 id="atouts">Les atouts d'un lieu face à la mer</h2>
+<ul>
+<li><strong>Un décor naturel</strong> : la vue fait une grande partie du travail, le décor peut rester plus léger.</li>
+<li><strong>La lumière de fin de journée</strong> : idéale pour l'accueil des invités et les photos.</li>
+<li><strong>Une ambiance détendue</strong>, appréciée pour un cocktail ou une réception plus intime.</li>
+</ul>
+
+<h2 id="contraintes">Les contraintes à anticiper</h2>
+<table>
+<thead><tr><th>Contrainte</th><th>Conséquence</th><th>Solution</th></tr></thead>
+<tbody>
+<tr><td>Vent</td><td>Voilages, bougies et compositions instables</td><td>Décor bas et lesté, LED, structures fixées</td></tr>
+<tr><td>Humidité du soir</td><td>Tissus et papeterie qui souffrent</td><td>Matériaux adaptés, installation tardive</td></tr>
+<tr><td>Fraîcheur nocturne</td><td>Invités âgés frigorifiés</td><td>Espace intérieur, plaids, chauffage d'appoint si autorisé</td></tr>
+<tr><td>Pluie hors saison</td><td>Réception compromise</td><td>Salle ou structure couverte de repli</td></tr>
+<tr><td>Accès parfois étroits</td><td>Retards, parking difficile</td><td>Navettes, voiturier</td></tr>
+</tbody>
+</table>
+<p>La question du plan de repli est centrale ; nous l'abordons aussi dans notre guide sur <a href="/articles/decor-mariage-nord-maroc-scenographie/">le décor de mariage dans le Nord du Maroc</a>.</p>
+
+<h2 id="visite">Comment visiter un lieu en bord de mer</h2>
+<ul>
+<li>Venez à l'heure exacte de la réception pour voir la lumière, le coucher du soleil et sentir la température.</li>
+<li>Si possible, visitez par une journée ventée : vous verrez comment le lieu se comporte.</li>
+<li>Repérez l'endroit où se placeraient la scène, les tables et la piste de danse.</li>
+<li>Demandez où se trouve l'espace couvert et quelle est sa capacité.</li>
+</ul>
+
+<h2 id="questions">Les questions à poser au propriétaire ou au gérant</h2>
+<ul>
+<li>Jusqu'à quelle heure la musique est-elle autorisée en extérieur ?</li>
+<li>Le lieu dispose-t-il d'une solution couverte incluse dans la location ?</li>
+<li>Quels sont les accès pour les prestataires (traiteur, décorateur, orchestre) ?</li>
+<li>Combien de places de parking sont disponibles ?</li>
+<li>Le lieu propose-t-il un hébergement pour la famille ?</li>
+</ul>
+
+<div class="callout"><strong>Conseil</strong><p>Pour profiter de la vue sans subir le vent, beaucoup de couples organisent l'accueil et le cocktail en extérieur au coucher du soleil, puis le dîner et la soirée dansante à l'intérieur ou sous une structure couverte.</p></div>
+
+<h2 id="saison">La saison</h2>
+<p>L'été est la période la plus demandée, avec des soirées plus douces mais une forte concurrence pour les lieux. Le printemps et le début de l'automne offrent souvent un bon compromis, avec davantage de disponibilités. En hiver, un lieu en bord de mer reste possible à condition de prévoir une réception principalement couverte. Pour l'ensemble du calendrier de préparation, consultez notre guide de <a href="/articles/organisation-mariage-tanger-wedding-planning/">l'organisation d'un mariage à Tanger</a>.</p>
+
+<h2 id="faq">FAQ : mariage en bord de mer</h2>
+<div class="faq">
+<details><summary>Le vent est-il vraiment un problème à Tanger ?</summary><p>Il peut l'être, la région du détroit étant exposée aux vents. Il faut donc adapter le décor et prévoir un espace abrité, même en été.</p></details>
+<details><summary>Faut-il un espace couvert même en été ?</summary><p>C'est fortement recommandé : il sert de repli en cas de vent fort ou d'averse, et de lieu plus chaud pour la fin de soirée.</p></details>
+<details><summary>Quand réserver un lieu face à la mer ?</summary><p>Le plus tôt possible, surtout pour une date d'été : ces lieux sont parmi les plus demandés.</p></details>
+</div>
+
+<h2 id="pour-finir">Comment profiter de la mer sans en subir les caprices ?</h2>
+<p>En choisissant un lieu qui combine vue et espace couvert, en adaptant le décor au vent et en organisant les moments forts en extérieur au bon moment de la journée. Pour comparer villa, jardin et salle de réception à Tanger, le guide de Luxury Events by Fouad sur le choix d'une <a href="https://luxuryeventsbyfouad.com/salle-mariage-tanger/">salle de mariage à Tanger</a> détaille les critères qui comptent et les facteurs qui font varier le budget.</p>
+""",
+related=["decor-mariage-nord-maroc-scenographie", "organisation-mariage-tanger-wedding-planning", "traiteur-tanger-mariage-reception"],
+external=("Visit Morocco (Office national marocain du tourisme) : Tanger", "https://visitmorocco.com/tangier"),
+),
+# ---------------------------------------------------------------------------
+dict(
+slug="catering-in-tangier-buffets-cocktails-modern-receptions",
+title="Catering in Tangier: buffets, cocktails and modern receptions",
+seo_title="Catering in Tangier: buffets, cocktails and receptions",
+desc="How modern catering works in Tangier: buffet and cocktail formats, Moroccan flavours in bite-sized form, dessert tables, drinks and practical tips for weddings, private parties and corporate events.",
+category="Culture", category_url="/culture/",
+image="moroccan-ceramics-display",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="Tangier has a long tradition of generous celebrations, and its food culture blends Moroccan, Andalusian and Mediterranean influences. Alongside the classic seated dinner, a more contemporary style of catering has become popular: buffets designed as displays, canapés passed among guests, and dessert tables that double as decor. This guide explains how it works and how to plan it.",
+key_answer="<p><strong>In short:</strong> modern catering in Tangier focuses on presentation and flow. Choose a format first (buffet, cocktail, dessert table or a mix), then build a menu that translates Moroccan flavours into easy-to-share pieces. Brief the caterer early with the date, venue, guest count and dietary needs, coordinate the presentation with the decorator, and confirm final numbers a few days before the event.</p>",
+body="""
+<h2 id="what-is">What "modern catering" means in Morocco</h2>
+<p>In Morocco, caterers often distinguish between a traditional <em>service traiteur</em>, built around a full Moroccan meal served at the table, and <em>catering moderne</em>, which focuses on buffets, cocktails, canapés and sweet tables with a contemporary presentation. The two are often combined: a modern cocktail for the welcome, then a traditional dinner. For the traditional side of wedding catering, see our French-language guide to <a href="/articles/traiteur-tanger-mariage-reception/">wedding catering in Tangier</a>.</p>
+
+<h2 id="formats">Formats compared</h2>
+<table>
+<thead><tr><th>Format</th><th>Atmosphere</th><th>Works best for</th><th>Plan for</th></tr></thead>
+<tbody>
+<tr><td>Buffet</td><td>Relaxed, varied</td><td>Private parties, corporate lunches</td><td>Enough stations to avoid queues</td></tr>
+<tr><td>Cocktail</td><td>Standing, sociable</td><td>Launches, welcome receptions, engagements</td><td>Substantial quantities if no dinner follows</td></tr>
+<tr><td>Dessert table</td><td>Visual highlight</td><td>Weddings, henna nights, birthdays</td><td>Shade, cooling, refills</td></tr>
+<tr><td>Live station</td><td>Interactive</td><td>Brunches, cocktails, corporate events</td><td>Space, ventilation, power</td></tr>
+</tbody>
+</table>
+
+<h2 id="menu">Moroccan flavours in small formats</h2>
+<ul>
+<li><strong>Savoury</strong>: mini pastillas, briouates with meat, cheese or seafood, spiced kefta skewers, msemen bites, zaalouk or taktouka in spoons, stuffed dates.</li>
+<li><strong>Sweet</strong>: cornes de gazelle, ghriba, almond and honey briouates, fruit skewers, orange blossom verrines.</li>
+<li><strong>Drinks</strong>: mint tea, fresh orange juice, seasonal fruit cocktails and flavoured waters. Many Moroccan celebrations are alcohol-free, so the drinks offer deserves real attention.</li>
+</ul>
+<p>Guests discovering Moroccan cuisine for the first time may enjoy our broader guide to <a href="/articles/moroccan-culture-traditions-food/">Moroccan culture, traditions and food</a>.</p>
+
+<h2 id="presentation">Presentation and decor</h2>
+<p>Modern catering treats the buffet as part of the setting. Share your colour palette with the caterer, choose serving pieces that match the style of the event (silver trays, wood, glass, brass), use different heights, and make sure the display is well lit in the evening. Coordinating with the decorator avoids clashes and duplicated elements; our guide to <a href="/articles/decor-mariage-nord-maroc-scenographie/">wedding decor in northern Morocco</a> (in French) covers the decor side.</p>
+
+<div class="callout"><strong>Tip</strong><p>Nuts are common in Moroccan sweets and some savoury dishes such as pastilla. Label buffet items clearly and tell the caterer about allergies in advance.</p></div>
+
+<h2 id="planning">Planning checklist</h2>
+<ul>
+<li>Date, venue and approximate guest count.</li>
+<li>Format: buffet, cocktail, dessert table, stations or a combination.</li>
+<li>Venue facilities: kitchen or prep space, power, tables, linen.</li>
+<li>Dietary requirements and allergens.</li>
+<li>Staffing: who serves, refills and clears.</li>
+<li>Timing: when each part opens and closes.</li>
+<li>Weather plan for outdoor receptions: wind and heat affect food and displays.</li>
+</ul>
+
+<h2 id="faq">FAQ: catering in Tangier</h2>
+<div class="faq">
+<details><summary>Can a cocktail replace a full dinner?</summary><p>Yes, if quantities and variety are planned for it. Tell the caterer clearly whether the cocktail is the main meal or a prelude to a dinner.</p></details>
+<details><summary>Can modern and traditional catering be combined?</summary><p>Yes. A modern buffet or cocktail for the welcome followed by a traditional Moroccan dinner is a popular combination.</p></details>
+<details><summary>How early should I book a caterer?</summary><p>As soon as the date and venue are confirmed, especially for summer events, which are the busiest period.</p></details>
+</div>
+
+<h2 id="final-thoughts">Where to start?</h2>
+<p>Decide on the format and the guest count, then contact caterers with a short written brief. For buffets, canapés, drinks and dessert tables styled to match the decor of weddings, private parties and corporate events, Luxury Events by Fouad offers <a href="https://luxuryeventsbyfouad.com/catering-moderne-a-tanger/">buffet catering in Tangier</a> and across northern Morocco.</p>
+""",
+related=["traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food", "decor-mariage-nord-maroc-scenographie"],
+external=("Visit Morocco (Moroccan National Tourist Office): Tangier", "https://visitmorocco.com/tangier"),
+),
 ]
