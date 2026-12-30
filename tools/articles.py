@@ -960,4 +960,62 @@ body="""
 related=["excursion-2-dias-fez-desierto-merzouga", "sahara-desert-morocco-guide", "moroccan-culture-traditions-food"],
 external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="ruta-7-dias-marrakech-desierto-valle-del-draa",
+lang="es",
+title="Ruta de 7 días desde Marrakech al desierto: ida por el Dades y vuelta por el valle del Draa",
+seo_title="Ruta de 7 días desde Marrakech al desierto de Merzouga",
+desc="Cómo es un circuito circular de una semana desde Marrakech: dos días en la ciudad, el Tizi n'Tichka, el Dades y el Todra, una noche en las dunas de Merzouga y el regreso por el Anti Atlas, el valle del Draa y Telouet.",
+category="Itineraries", category_url="/travel-guides/",
+image="atlas-mountains-winding-road",
+published="2026-12-30", updated=None,
+destinations=[],
+intro="Una semana es la duración más habitual para un primer viaje a Marruecos con el desierto incluido. Desde Marrakech, la forma más completa de aprovecharla es un circuito que va al Sahara por una ruta y vuelve por otra. Esta guía explica cómo se reparten los días, qué se ve en cada tramo y qué conviene saber antes de reservar.",
+key_answer="<p><strong>En resumen:</strong> un circuito de siete días desde Marrakech suele dedicar dos días a la ciudad, cruzar el Alto Atlas por el Tizi n'Tichka hasta las gargantas del Dades, seguir por el Todra y Erfoud hasta una noche en las dunas de Merzouga, y regresar por Rissani, el Anti Atlas, N'Kob y el valle del Draa hasta Ouarzazate, con Ait Ben Haddou y Telouet el último día de ruta. Tres jornadas tienen muchas horas de carretera, por lo que lo habitual es hacerlo con conductor.</p>",
+body="""
+<h2 id="por-que-circular">Por qué ir por una ruta y volver por otra</h2>
+<p>Muchas rutas cortas al desierto repiten el eje Dades–Todra a la ida y a la vuelta. Con siete días se puede cerrar un bucle: subir por el norte del Atlas y regresar por el sur, de modo que cada jornada trae paisajes nuevos. Si es tu primera vez en la ciudad, nuestra <a href="/articles/marrakech-travel-guide/">guía de Marrakech</a> (en inglés) te ayudará a aprovechar los dos primeros días.</p>
+
+<h2 id="etapas">Las etapas, día a día</h2>
+<div class="table-wrap"><table>
+<caption>Reparto habitual de un circuito de 7 días desde Marrakech (distancias aproximadas)</caption>
+<thead><tr><th scope="col">Día</th><th scope="col">Etapa</th><th scope="col">Lo esencial</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Llegada a Marrakech</td><td>Paseo por la medina</td></tr>
+<tr><td>2</td><td>Marrakech</td><td>Koutoubia, tumbas saadíes, palacios de la Bahía y El Badi, Majorelle</td></tr>
+<tr><td>3</td><td>Marrakech → Dades (unos 330 km)</td><td>Tizi n'Tichka, Ait Ben Haddou, Skoura, valle de las Rosas</td></tr>
+<tr><td>4</td><td>Dades → Merzouga (unos 300 km)</td><td>Gargantas del Todra, Erfoud, noche en el Erg Chebbi</td></tr>
+<tr><td>5</td><td>Merzouga → Ouarzazate (unos 360 km)</td><td>Rissani, Alnif, N'Kob, valle del Draa, Tizi n'Tinififft</td></tr>
+<tr><td>6</td><td>Ouarzazate → Marrakech (unos 200 km)</td><td>Ait Ben Haddou, kasbah de Telouet</td></tr>
+<tr><td>7</td><td>Marrakech</td><td>Tiempo libre y traslado al aeropuerto</td></tr>
+</tbody></table></div>
+
+<h2 id="alto-atlas">El Alto Atlas y la ruta de las kasbahs</h2>
+<p>El tercer día cruza el Tizi n'Tichka, a unos 2.260 metros, y baja hacia Ait Ben Haddou, el ksar de adobe Patrimonio Mundial que ha servido de escenario a numerosas películas. La tarde sigue por el oasis de Skoura y el valle de las Rosas hasta las gargantas del Dades.</p>
+
+<h2 id="desierto">El desierto de Merzouga</h2>
+<p>Tras las gargantas del Todra y una parada en Erfoud, famosa por su mármol negro con fósiles, se llega a Merzouga para el paseo en dromedario al atardecer y la noche en un campamento del Erg Chebbi. Para saber qué esperar, lee nuestra guía (en inglés) sobre <a href="/articles/sahara-desert-morocco-guide/">el desierto del Sahara en Marruecos</a>, y si te interesan los alrededores, la de <a href="/articles/que-ver-alrededor-de-merzouga-rissani-khamlia/">qué ver alrededor de Merzouga</a>.</p>
+
+<h2 id="vuelta">La vuelta por el sur</h2>
+<p>El quinto día es el más diferente: desde Rissani la carretera atraviesa el Anti Atlas por Alnif, conocida por sus trilobites, Tazzarine y N'Kob, con sus numerosas kasbahs, antes de llegar al palmeral del Draa y subir el Tizi n'Tinififft, a unos 1.660 metros, hasta Ouarzazate. El sexto día vuelve a Ait Ben Haddou y visita la kasbah de Telouet, antiguo palacio de la familia Glaoui, antes de regresar a Marrakech por el Tichka.</p>
+
+<div class="callout"><strong>Conviene saber</strong><p>Los días 3, 4 y 5 concentran muchas horas de carretera. Pide el itinerario detallado, confirma el tipo de carpa en el desierto y revisa qué comidas y entradas están incluidas.</p></div>
+
+<h2 id="cuando">Cuándo hacerlo</h2>
+<p>Primavera y otoño son las mejores épocas. En invierno el Tichka puede tener nieve y las noches del desierto son frías; en verano el calor del sur obliga a madrugar. Si te interesa una versión más larga que incluya el norte y las ciudades imperiales, consulta nuestro <a href="/articles/circuito-10-dias-marruecos-desde-marrakech/">circuito de 10 días desde Marrakech</a>.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Se puede hacer en menos días?</summary><p>Sí, existen versiones de 3, 4 o 5 días desde Marrakech, pero suelen repetir carretera y dejar fuera el valle del Draa y Telouet.</p></details>
+<details><summary>¿Cuántas noches se pasan en el desierto?</summary><p>Normalmente una, en un campamento del Erg Chebbi.</p></details>
+<details><summary>¿Es mejor ir por libre?</summary><p>Es posible, pero implica conducir muchas horas en carreteras de montaña. Un circuito con conductor simplifica la logística.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Cómo comparar propuestas?</h2>
+<p>Fíjate en si la vuelta repite o no el camino de ida, en el tipo de alojamiento y en lo que incluye cada día. Como referencia, el <a href="https://viajerosamarrakech.com/project/tour-de-7-dias-desde-marrakech-al-desierto/">Tour de 7 días desde Marrakech al desierto</a> de Viajeros a Marrakech publica este mismo bucle día a día, con guías de habla hispana y noche en carpa privada en Merzouga.</p>
+""",
+related=["que-ver-alrededor-de-merzouga-rissani-khamlia", "circuito-10-dias-marruecos-desde-marrakech", "sahara-desert-morocco-guide"],
+external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
+),
 ]
