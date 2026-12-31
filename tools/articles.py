@@ -1401,4 +1401,63 @@ body="""
 related=["traiteur-tanger-mariage-reception", "moroccan-culture-traditions-food", "decor-mariage-nord-maroc-scenographie"],
 external=("Visit Morocco (Moroccan National Tourist Office): Tangier", "https://visitmorocco.com/tangier"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="barrio-judio-essaouira-mellah-bayt-dakira",
+lang="es",
+title="El barrio judío de Essaouira: qué queda del mellah y cómo visitarlo",
+seo_title="Barrio judío de Essaouira: mellah, sinagogas y Bayt Dakira",
+desc="Guía del antiguo barrio judío de Essaouira: por qué fue importante, qué es Bayt Dakira, qué sinagogas se conservan y cómo recorrer el mellah con respeto en una visita corta.",
+category="Culture", category_url="/culture/",
+image="moroccan-ceramics-display",
+published="2026-12-31", updated=None,
+destinations=["essaouira"],
+intro="La mayoría de visitas a Essaouira se concentran entre el puerto, la plaza y las murallas. En el norte de la medina hay un barrio más silencioso que explica buena parte de la historia de la ciudad: el mellah. Esta guía cuenta qué fue, qué se conserva y cómo incluirlo en una visita de un día.",
+key_answer="<p><strong>En resumen:</strong> el mellah es el antiguo barrio judío de Essaouira, situado en la parte norte de la medina. La visita principal es Bayt Dakira, la «Casa de la Memoria», un espacio cultural que integra la sinagoga Simon Attias, construida en el siglo XIX. En la misma zona están las sinagogas Slat Lkahal y Haim Pinto. Con una hora suele bastar, y conviene confirmar los horarios antes de ir.</p>",
+body="""
+<h2 id="por-que">Por qué hubo una comunidad judía importante</h2>
+<p>Essaouira, conocida durante mucho tiempo como Mogador, se desarrolló en el siglo XVIII como puerto comercial abierto a Europa. El sultán Mohammed ben Abdallah atrajo a comerciantes para que lo pusieran en marcha, y entre ellos había familias judías que actuaban como intermediarias con las casas comerciales extranjeras. Con el tiempo, la comunidad creció y participó en casi todos los oficios de la ciudad, del comercio a la orfebrería.</p>
+<p>A lo largo del siglo XX la mayor parte de las familias emigró. Quedaron las casas, las sinagogas, los cementerios y una memoria que la ciudad ha empezado a recuperar en los últimos años.</p>
+
+<h2 id="que-ver">Qué se puede visitar</h2>
+<div class="table-wrap"><table>
+<caption>Lugares principales del patrimonio judío de Essaouira</caption>
+<thead><tr><th scope="col">Lugar</th><th scope="col">Qué es</th><th scope="col">Antes de ir</th></tr></thead>
+<tbody>
+<tr><td>Bayt Dakira</td><td>Museo y centro cultural con la sinagoga Simon Attias y un centro de investigación</td><td>Confirma días y horario</td></tr>
+<tr><td>Sinagoga Slat Lkahal</td><td>Antigua sinagoga comunitaria, restaurada</td><td>El acceso puede depender de la persona encargada</td></tr>
+<tr><td>Sinagoga Haim Pinto</td><td>Vinculada al rabino del mismo nombre, muy venerado</td><td>Lugar de culto y peregrinación: viste con discreción</td></tr>
+<tr><td>Calles del mellah</td><td>Casas antiguas y detalles en las fachadas</td><td>Mejor con luz del día</td></tr>
+</tbody></table></div>
+
+<h2 id="bayt-dakira">Bayt Dakira, la Casa de la Memoria</h2>
+<p>Es la mejor puerta de entrada al tema. El edificio reúne la sinagoga Simon Attias, que data de 1882, una exposición sobre la vida judía en la ciudad y el centro de investigación Haim y Célia Zafrani, dedicado a las relaciones entre el judaísmo y el islam. Objetos, fotografías y textos muestran una convivencia cotidiana, con sus costumbres compartidas y sus diferencias.</p>
+
+<h2 id="detalles">Detalles que pasan desapercibidos</h2>
+<p>Al caminar por el barrio, levanta la vista hacia los dinteles. En algunas puertas de piedra se distinguen estrellas de David talladas. También llama la atención el contraste entre edificios rehabilitados y otros muy deteriorados: la humedad y la sal castigan los muros más próximos al mar.</p>
+
+<div class="callout"><strong>Conviene saber</strong><p>El mellah es un barrio habitado, no un decorado. Evita fotografiar a los vecinos sin permiso, no entres en edificios en mal estado y deja la visita para las horas de luz.</p></div>
+
+<h2 id="incluirlo">Cómo incluirlo en una visita de un día</h2>
+<ol>
+<li>Empieza por el puerto y la plaza Moulay Hassan.</li>
+<li>Continúa por la muralla hasta la Skala de la Ville.</li>
+<li>Sigue hacia el norte hasta el mellah y visita Bayt Dakira.</li>
+<li>Vuelve hacia el sur por la calle comercial principal.</li>
+</ol>
+<p>Para el contexto general de la ciudad, consulta nuestra página sobre <a href="/destinations/essaouira/">Essaouira</a> (en inglés). Si te interesa cómo se mezclan las influencias en la vida diaria del país, lee también la guía de <a href="/articles/moroccan-culture-traditions-food/">cultura y tradiciones de Marruecos</a> (en inglés).</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Qué significa mellah?</summary><p>Es el nombre que reciben en Marruecos los antiguos barrios judíos de las ciudades. Se suele relacionar con la palabra árabe para «sal».</p></details>
+<details><summary>¿Cuánto tiempo hace falta?</summary><p>Alrededor de una hora para Bayt Dakira y un paseo corto. Algo más si quieres visitar las otras sinagogas.</p></details>
+<details><summary>¿Se puede visitar por libre?</summary><p>Sí. Un guía local ayuda a encontrar los detalles y a saber qué sinagogas están abiertas ese día.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Merece la pena si solo tienes unas horas?</h2>
+<p>Sí, siempre que ya hayas reservado tiempo para lo esencial. Si llegas desde Marrakech, organiza primero el puerto, la medina y las murallas, y deja el mellah como última parada antes de volver. La guía de Viajeros a Marrakech sobre <a href="https://viajerosamarrakech.com/que-ver-en-essaouira/">qué ver en Essaouira en un día</a> ordena las visitas por prioridades según las horas disponibles.</p>
+""",
+related=["marrakech-travel-guide", "moroccan-culture-traditions-food", "best-places-to-visit-in-morocco"],
+external=("Wikipedia: Bayt Dakira", "https://en.wikipedia.org/wiki/Bayt_Dakira"),
+),
 ]
