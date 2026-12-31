@@ -1460,4 +1460,60 @@ body="""
 related=["marrakech-travel-guide", "moroccan-culture-traditions-food", "best-places-to-visit-in-morocco"],
 external=("Wikipedia: Bayt Dakira", "https://en.wikipedia.org/wiki/Bayt_Dakira"),
 ),
+# ---------------------------------------------------------------------------
+dict(
+slug="ciudades-marruecos-poco-turisticas",
+lang="es",
+title="Cinco ciudades de Marruecos con menos turismo y cómo añadirlas a tu ruta",
+seo_title="5 ciudades de Marruecos poco turísticas que caben en tu ruta",
+desc="Taroudant, Salé, Azemmour, Sefrou y Moulay Idriss: qué tiene cada una, desde qué ciudad grande se visita y para qué tipo de viajero merece la pena el desvío.",
+category="Itineraries", category_url="/travel-guides/",
+image="atlas-mountains-winding-road",
+published="2026-12-31", updated=None,
+destinations=[],
+intro="Las ciudades famosas de Marruecos lo son con motivo, y casi cualquier primer viaje pasa por ellas. Pero muy cerca de varias hay otras más pequeñas, con murallas, zocos y vida diaria, donde el turismo es solo una parte del paisaje. Esta guía propone cinco que se pueden sumar sin rehacer el itinerario.",
+key_answer="<p><strong>En resumen:</strong> si vas a Agadir, añade Taroudant; desde Rabat, cruza a Salé; desde Casablanca o El Jadida, para en Azemmour; desde Fez, acércate a Sefrou; y desde Meknes, combina Moulay Idriss con las ruinas de Volubilis. Casi todas se visitan en medio día y ninguna exige cambiar de alojamiento.</p>",
+body="""
+<h2 id="comparacion">Las cinco, de un vistazo</h2>
+<div class="table-wrap"><table>
+<caption>Ciudades pequeñas y la ciudad grande desde la que se visitan (tiempos orientativos)</caption>
+<thead><tr><th scope="col">Ciudad</th><th scope="col">Base</th><th scope="col">Lo mejor</th><th scope="col">Tiempo</th></tr></thead>
+<tbody>
+<tr><td>Taroudant</td><td>Agadir</td><td>Murallas y zocos cotidianos</td><td>Medio día o una noche</td></tr>
+<tr><td>Salé</td><td>Rabat</td><td>Madraza meriní y medina local</td><td>Dos o tres horas</td></tr>
+<tr><td>Azemmour</td><td>Casablanca o El Jadida</td><td>Medina blanca sobre el río</td><td>Dos o tres horas</td></tr>
+<tr><td>Sefrou</td><td>Fez</td><td>Artesanía textil y mercado</td><td>Medio día</td></tr>
+<tr><td>Moulay Idriss</td><td>Meknes</td><td>Vistas y cercanía a Volubilis</td><td>Medio día</td></tr>
+</tbody></table></div>
+
+<h2 id="taroudant">Taroudant: murallas color ocre en el valle del Sus</h2>
+<p>A menudo la llaman «la pequeña Marrakech», una comparación que se queda en las murallas. Dentro, los zocos venden sobre todo a la gente de la comarca: especias, aceite de argán, cuero, joyería de plata. El recorrido alrededor de los muros, a pie, en bicicleta o en calesa, es lo más agradecido, sobre todo al final de la tarde. Funciona bien como descanso entre Agadir y las montañas del Anti Atlas.</p>
+
+<h2 id="sale">Salé: al otro lado del río</h2>
+<p>Está frente a Rabat, separada por el Bu Regreg, y el tranvía une ambas orillas. Durante el siglo XVII fue conocida por sus corsarios. Hoy es una ciudad residencial con una medina muy viva y una pequeña joya: la madraza meriní del siglo XIV, situada junto a la Gran Mezquita, con yeserías y madera tallada. Desde su azotea, cuando está abierta, se ve toda la desembocadura.</p>
+
+<h2 id="azemmour">Azemmour: una medina asomada al Oum Er-Rbia</h2>
+<p>Los portugueses fortificaron este lugar a comienzos del siglo XVI y parte de sus murallas sigue en pie sobre el río. En las calles blancas hay murales y algunos talleres de artistas. Es una parada tranquila y sin grandes monumentos, ideal para quien disfruta paseando con una cámara. Se combina en el día con El Jadida y su cisterna portuguesa.</p>
+
+<h2 id="sefrou">Sefrou: la vecina discreta de Fez</h2>
+<p>A unos 30 kilómetros al sur de Fez, con un río que atraviesa la medina y un antiguo barrio judío de casas altas. Es conocida por los botones de seda que se cosen a mano para las chilabas y por la fiesta de las cerezas, que suele celebrarse en junio y figura en la lista del patrimonio inmaterial de la UNESCO. El pueblo de Bhalil, muy cerca, conserva viviendas excavadas en la roca. Antes de ir, lee nuestra <a href="/articles/fes-medina-guide/">guía de la medina de Fez</a> (en inglés).</p>
+
+<h2 id="moulay-idriss">Moulay Idriss: la ciudad santa junto a Volubilis</h2>
+<p>Se extiende por dos colinas y guarda el mausoleo de Idris I, fundador de la primera dinastía islámica del país. El recinto religioso está reservado a los musulmanes, pero las calles, el mercado y los miradores están abiertos a todos. Las ruinas romanas de Volubilis quedan a pocos kilómetros, de modo que la visita conjunta es natural.</p>
+
+<div class="callout"><strong>Conviene saber</strong><p>Al haber menos turismo, también hay menos servicios: pocos cajeros, menos restaurantes abiertos entre horas y horarios de monumentos variables. Lleva efectivo, viste con discreción y pide permiso antes de fotografiar a nadie.</p></div>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Se pueden visitar sin guía?</summary><p>Sí. Son ciudades pequeñas y fáciles de recorrer. Un guía local aporta contexto en Moulay Idriss y en Volubilis.</p></details>
+<details><summary>¿Son una buena idea para un primer viaje?</summary><p>Como añadido, sí. Como sustitución de Marrakech o Fez, solo si ya sabes que prefieres lugares tranquilos.</p></details>
+<details><summary>¿Hay transporte público?</summary><p>A Salé se llega en tranvía desde Rabat. En las demás se usan taxis colectivos, autobuses o coche.</p></details>
+</div>
+
+<h2 id="para-terminar">¿Cuál elegir?</h2>
+<p>La que quede más cerca de tu ruta. Ese es el truco: primero se deciden las paradas principales y después se añade una pequeña. Para la primera parte puedes consultar la guía de Viajeros a Marrakech con las <a href="https://viajerosamarrakech.com/ciudades-de-marruecos-para-visitar/">principales ciudades de Marruecos para visitar</a>, sus días y sus distancias, y nuestra selección de <a href="/articles/best-places-to-visit-in-morocco/">lugares que ver en Marruecos</a> (en inglés).</p>
+""",
+related=["fes-medina-guide", "best-places-to-visit-in-morocco", "barrio-judio-essaouira-mellah-bayt-dakira"],
+external=("Visit Morocco (Oficina Nacional Marroquí de Turismo)", "https://www.visitmorocco.com/es"),
+),
 ]
